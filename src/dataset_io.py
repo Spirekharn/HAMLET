@@ -57,8 +57,16 @@ def enumerate_images(ds: dict, cfg: dict, log) -> list[Item]:
 
 
 # --------------------------------------------------------------------------- labels
-def _get_field(rec: dict, spec: str | None):
+def _get_field(rec: dict, spec):
+    """spec: "col", "col[idx]" (element of a list field), or a list of column names
+    for one-hot files (returns the name of the first column whose value is 1/true)."""
     if not spec:
+        return None
+    if isinstance(spec, (list, tuple)):
+        for col in spec:
+            v = rec.get(col)
+            if str(v).strip().lower() in ("1", "1.0", "true", "yes"):
+                return col
         return None
     m = re.fullmatch(r"(.+?)\[(-?\d+)\]", spec)
     if m:

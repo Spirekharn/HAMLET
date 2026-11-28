@@ -4,7 +4,7 @@
 
 Cleaned, uniformly formatted meme images (240x240 PNG) with one master sheet (`memes_master.xlsx` / `memes_master.csv`) linking every row to its image on GitHub. Prepared for a thesis comparing how humans and AI models judge memes as offensive or not.
 
-_Generated 2026-11-27 06:14._
+_Generated 2026-11-29 04:33._
 
 ## Contents
 

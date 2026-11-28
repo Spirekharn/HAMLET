@@ -58,13 +58,22 @@ datasets:
     # Official annotations: github.com/LCS2-IIITD/MOMENTA -> HarMeme_V1/Annotations/
     # Save them (same file names) into  <datasets_root>/HarMeme_annotations/Harm-C/ and /Harm-P/.
     # Harm-P uses the de-duplicated *_v1 files, as the MOMENTA README recommends.
+    # When the official files are downloaded, uncomment these six lines (keep them
+    # first: if an image appears in two files, the first file wins).
     annotations:
-      - {path: "../HarMeme_annotations/Harm-C/train.jsonl",    format: jsonl, split: train}
-      - {path: "../HarMeme_annotations/Harm-C/val.jsonl",      format: jsonl, split: val}
-      - {path: "../HarMeme_annotations/Harm-C/test.jsonl",     format: jsonl, split: test}
-      - {path: "../HarMeme_annotations/Harm-P/train_v1.jsonl", format: jsonl, split: train}
-      - {path: "../HarMeme_annotations/Harm-P/val_v1.jsonl",   format: jsonl, split: val}
-      - {path: "../HarMeme_annotations/Harm-P/test_v1.jsonl",  format: jsonl, split: test}
+      # - {path: "../HarMeme_annotations/Harm-C/train.jsonl",    format: jsonl, split: train}
+      # - {path: "../HarMeme_annotations/Harm-C/val.jsonl",      format: jsonl, split: val}
+      # - {path: "../HarMeme_annotations/Harm-C/test.jsonl",     format: jsonl, split: test}
+      # - {path: "../HarMeme_annotations/Harm-P/train_v1.jsonl", format: jsonl, split: train}
+      # - {path: "../HarMeme_annotations/Harm-P/val_v1.jsonl",   format: jsonl, split: val}
+      # - {path: "../HarMeme_annotations/Harm-P/test_v1.jsonl",  format: jsonl, split: test}
+      # Interim: Kaggle re-upload of the Harm-C test split (354 memes), one 0/1 column per label.
+      - path: "B:/test.csv"
+        format: csv
+        split: test
+        fields:
+          label:  ["not harmful", "somewhat harmful", "very harmful"]
+          target: ["individual", "organization", "community", "society"]
     annotation_fields:
       image: image
       label: "labels[0]"
