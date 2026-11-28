@@ -1,0 +1,105 @@
+# =============================================================================
+# Meme dataset pipeline - configuration
+# All relative paths are resolved against the folder that contains THIS file.
+# Adding a dataset = adding one entry under `datasets:` (nothing else to change).
+# =============================================================================
+
+paths:
+  datasets_root: "../.."     # folder that holds the extracted (read-only) dataset folders
+  output_dir: ".."           # the processed/ folder (this is what you push to GitHub)
+
+# ---- FILL THESE IN before uploading, then run:  python src/pipeline.py --only excel
+github:
+  github_user: "Spirekharn"
+  github_repo: "HAMLET"
+  branch: "main"
+
+processing:
+  size: 240                  # output is size x size
+  mode: pad                  # pad | stretch | crop   (CLI --mode overrides)
+  pad_border_px: 2           # pad colour = median colour of the outer N-pixel border
+  pad_fallback_rgb: [255, 255, 255]
+  sharpen:
+    enabled: false           # CLI --sharpen turns it on
+    radius: 1.0              # mild UnsharpMask
+    percent: 60
+    threshold: 2
+  image_format: png          # png (lossless, default) | jpeg (fallback if repo too big)
+  jpeg_quality: 95
+  size_limit_mb: 900         # stop before writing the Excel if processed/images is bigger
+  phash_max_distance: 5      # Hamming distance <= this  ->  duplicate / near-duplicate
+  readability_threshold: 0.6 # Low_Readability = Readability < this
+  sample_seed: 42            # used for --limit sampling and contact sheets
+  ocr:
+    gpu: auto                # auto | true | false
+    paragraph_x_ths: 1.0     # EasyOCR paragraph grouping (same defaults as paragraph=True)
+    paragraph_y_ths: 0.5
+
+# -----------------------------------------------------------------------------
+# Datasets. Keys:
+#   name           short name, used as the Dataset column and images/<name>/ folder
+#   code           file-name prefix -> <CODE>_00001.png  (upper-case letters/digits)
+#   full_name      long descriptive name (README)
+#   path           dataset folder, relative to paths.datasets_root
+#   image_dirs     sub-folders (relative to path) holding images; omit = scan all of path
+#   ocr_languages  EasyOCR language codes
+#   annotations    list of label files (relative to path); format = xlsx|csv|tsv|jsonl|json
+#   annotation_fields  column/key names; "labels[0]" picks element 0 of a list field
+#   label_map      raw label (case-insensitive) -> normalised Type + Binary_Label
+#   citation       reference text for README
+# -----------------------------------------------------------------------------
+datasets:
+  - name: HarMeme
+    code: HARM
+    full_name: "HarMeme - harmful memes (Harm-C: COVID-19, Harm-P: US politics)"
+    path: HarMeme_Images
+    image_dirs: [harmeme_images_covid_19, harmeme_images_us_pol]
+    ocr_languages: [en]
+    # Official annotations: github.com/LCS2-IIITD/MOMENTA -> HarMeme_V1/Annotations/
+    # Save them (same file names) into  <datasets_root>/HarMeme_annotations/Harm-C/ and /Harm-P/.
+    # Harm-P uses the de-duplicated *_v1 files, as the MOMENTA README recommends.
+    annotations:
+      - {path: "../HarMeme_annotations/Harm-C/train.jsonl",    format: jsonl, split: train}
+      - {path: "../HarMeme_annotations/Harm-C/val.jsonl",      format: jsonl, split: val}
+      - {path: "../HarMeme_annotations/Harm-C/test.jsonl",     format: jsonl, split: test}
+      - {path: "../HarMeme_annotations/Harm-P/train_v1.jsonl", format: jsonl, split: train}
+      - {path: "../HarMeme_annotations/Harm-P/val_v1.jsonl",   format: jsonl, split: val}
+      - {path: "../HarMeme_annotations/Harm-P/test_v1.jsonl",  format: jsonl, split: test}
+    annotation_fields:
+      image: image
+      label: "labels[0]"
+      target: "labels[1]"
+      text: text
+    label_map:
+      "not harmful":      {type: "harmless",          binary: 0}
+      "somewhat harmful": {type: "partially harmful", binary: 1}
+      "very harmful":     {type: "very harmful",      binary: 1}
+    citation: >-
+      Shraman Pramanick, Dimitar Dimitrov, Rituparna Mukherjee, Shivam Sharma,
+      Md. Shad Akhtar, Preslav Nakov and Tanmoy Chakraborty. 2021.
+      Detecting Harmful Memes and Their Targets. In Findings of the Association
+      for Computational Linguistics: ACL-IJCNLP 2021.
+
+  - name: MUTE
+    code: MUTE
+    full_name: "MUTE - multimodal Bengali / code-mixed hateful memes"
+    path: MUTE
+    image_dirs: [Memes]
+    ocr_languages: [bn, en]
+    annotations:
+      - {path: train_hate.xlsx, format: xlsx, split: train}
+      - {path: valid_hate.xlsx, format: xlsx, split: valid}
+      - {path: test_hate.xlsx,  format: xlsx, split: test}
+    annotation_fields:
+      image: image_name
+      label: Label
+      target: null
+      text: Captions
+    label_map:
+      "hate":     {type: "hate",     binary: 1}
+      "not-hate": {type: "not-hate", binary: 0}
+    citation: >-
+      Eftekhar Hossain, Omar Sharif and Mohammed Moshiul Hoque. 2022.
+      MUTE: A Multimodal Dataset for Detecting Hateful Memes. In Proceedings of
+      the 2nd Conference of the Asia-Pacific Chapter of the ACL and the 12th
+      International Joint Conference on NLP: Student Research Workshop (AACL-IJCNLP 2022).
