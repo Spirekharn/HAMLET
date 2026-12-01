@@ -6,20 +6,23 @@ HarMeme  rows  7096 | failed   0 | labelled  7013 | duplicates  731 | upscaled  
          mean Readability 0.746
 MUTE     rows  4369 | failed   0 | labelled  4156 | duplicates   79 | upscaled     1 | low readability  2118 | mean OCR_Match 0.711 (n=4156)
          mean Readability 0.586
-processed/images: 805.4 MB (limit 900 MB)
+MemoSen  rows  4369 | failed   0 | labelled  4368 | duplicates 4369 | upscaled     1 | low readability  2118 | mean OCR_Match 0.707 (n=4368)
+         mean Readability 0.586
+processed/images: 1133.7 MB (limit 900 MB)
 
 COUNTS (input = output images = Excel rows, minus logged failures)
 OK   HarMeme: inputs=7096 failed=0 expected=7096 rows=7096 files_for_rows=7096 files_in_folder=7096
 OK   MUTE: inputs=4369 failed=0 expected=4369 rows=4369 files_for_rows=4369 files_in_folder=4369
-OK   every image is 240x240, RGB, PNG: 11465/11465
+OK   MemoSen: inputs=4369 failed=0 expected=4369 rows=4369 files_for_rows=4369 files_in_folder=4369
+OK   every image is 240x240, RGB, PNG: 15834/15834
 OK   Excel header order (first five: ['File_Name', 'Format', 'Sentiment', 'Dataset', 'Type'])
-OK   Excel rows = 11465 (records 11465)
-OK   every Excel row's image exists (11465/11465)
-OK   every hyperlink well-formed and matching config (11465/11465)
+OK   Excel rows = 15834 (records 15834)
+OK   every Excel row's image exists (15834/15834)
+OK   every hyperlink well-formed and matching config (15834/15834)
 OK   dropdowns on Sentiment (C) and Content_Category (F)
 OK   README sheet present
-OK   CSV (UTF-8 BOM) rows = 11465
+OK   CSV (UTF-8 BOM) rows = 15834
 
 CONFIG TO FILL BEFORE UPLOADING: none (links are final)
 errors/warnings log: B:\Thesis\my part of datasets\processed\logs\errors.log
-elapsed: 226 s
+elapsed: 906 s

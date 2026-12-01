@@ -46,7 +46,7 @@ def column_docs(cfg: dict) -> dict[str, str]:
         "Dataset": "Short name of the source dataset. It is also the folder name under images/.",
         "Type": "The dataset's own label in lower case (see Label mapping).",
         "Content_Category": "Left blank, to be filled in by hand. Choices: " + ", ".join(CATEGORY_CHOICES) + ".",
-        "Binary_Label": "1 = offensive, 0 = not offensive, from label_map in config.yaml. Blank if the meme has no label.",
+        "Binary_Label": "1 = offensive, 0 = not offensive, from label_map in config.yaml. Blank if the meme has no label, or if the dataset's labels are not about offence (MemoSen labels sentiment).",
         "Original_Label": "The label exactly as written in the dataset's annotation file.",
         "Target": "Who the meme is aimed at, as given by the dataset (HarMeme only: individual, organization, community or society). If the authors list more than one target, only the first is kept. Blank if none.",
         "OCR_Text": "Text read by EasyOCR from the original full-size image. Paragraphs are in reading order, one per line.",
@@ -65,7 +65,7 @@ def column_docs(cfg: dict) -> dict[str, str]:
         "Scale": "Resize factor applied to the original. Pad mode: size / max(width, height). Crop mode: size / min(width, height). Blank in stretch mode.",
         "Pad_Left": "Padding added on the left, in pixels (pad mode). A negative value is the number of pixels cut off (crop mode). Original x = (x - Pad_Left) / Scale.",
         "Pad_Top": "Padding added on top, in pixels (pad mode). A negative value is the number of pixels cut off (crop mode). Original y = (y - Pad_Top) / Scale.",
-        "Split": "The dataset's own split (train, val/valid or test), from the annotation file that gave the label. Blank if the meme has no label.",
+        "Split": "The dataset's own split (train, val/valid or test), from the annotation file that gave the label. Blank if the meme has no label or the dataset has no official split (MemoSen).",
         "Dup_Group": "Group of near-duplicate memes, named after its earliest File_Name. Every member, the earliest one included, has the same value. Blank if the meme has no duplicates. Keep a whole group in the same split.",
         "Text_Script": "Script of the meme text (Original_Text if there is one, else OCR_Text). bengali or english when at least 80% of the letters are in that script, mixed otherwise, none when there are fewer than 3 letters.",
         "PHash": "64-bit perceptual hash (hex) of the cleaned original image. Used to find duplicates across datasets and across team members' sheets.",
@@ -353,11 +353,12 @@ def write_readme_md(cfg: dict, run_info: dict, rows: list[dict], path: Path) -> 
     L.append("")
     L.append("## Label mapping\n")
     L.append("`Type` is the dataset's own label in lower case. `Binary_Label`: 1 = offensive, 0 = not offensive. "
-             "Memes without a label in the dataset files have both columns blank.\n")
+             "Memes without a label in the dataset files have both columns blank. "
+             "MemoSen labels sentiment, not offence, so its Binary_Label is blank.\n")
     L.append("| Dataset | Raw label | Type | Binary_Label |\n|---|---|---|---|")
     for ds in cfg["datasets"]:
         for raw, m in ds["label_map"].items():
-            L.append(f"| {ds['name']} | `{raw}` | {m['type']} | {m.get('binary')} |")
+            L.append(f"| {ds['name']} | `{raw}` | {m['type']} | {'' if m.get('binary') is None else m['binary']} |")
     L.append("")
     L.append("## Processing steps\n")
     for k, v in _processing_lines(cfg, run_info):

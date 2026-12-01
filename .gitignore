@@ -29,3 +29,4 @@ config_suggested.yaml
 # (anchored with a leading / so images/<Dataset>/ is NOT ignored)
 /HarMeme_Images/
 /MUTE/
+/MemoSen/

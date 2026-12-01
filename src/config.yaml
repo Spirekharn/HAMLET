@@ -104,3 +104,28 @@ datasets:
       MUTE: A Multimodal Dataset for Detecting Hateful Memes. In Proceedings of
       the 2nd Conference of the Asia-Pacific Chapter of the ACL and the 12th
       International Joint Conference on NLP: Student Research Workshop (AACL-IJCNLP 2022).
+
+  - name: MemoSen
+    code: MEMO
+    full_name: "MemoSen - Bengali / code-mixed memes with sentiment labels"
+    path: MemoSen
+    image_dirs: [Memes]
+    ocr_languages: [bn, en]
+    # Same 4,369 images as MUTE (same file names, same bytes), labelled for sentiment.
+    # One label file and no official train/valid/test split, so Split stays blank.
+    annotations:
+      - {path: multi-sent.xlsx, format: xlsx}
+    annotation_fields:
+      image: image_name
+      label: Label_Sentiment
+      target: null
+      text: Captions
+    # Sentiment is not a harm label, so Binary_Label is left blank.
+    label_map:
+      "positive": {type: "positive"}
+      "negative": {type: "negative"}
+      "neutral":  {type: "neutral"}
+    citation: >-
+      Eftekhar Hossain, Omar Sharif and Mohammed Moshiul Hoque. 2022.
+      MemoSen: A Multimodal Dataset for Sentiment Analysis of Memes. In Proceedings
+      of the Thirteenth Language Resources and Evaluation Conference (LREC 2022).
