@@ -51,7 +51,7 @@ processing:
 datasets:
   - name: HarMeme
     code: HARM
-    full_name: "HarMeme - harmful memes (Harm-C: COVID-19, Harm-P: US politics)"
+    full_name: "HarMeme - harmful memes on COVID-19 (Harm-C) and US politics (Harm-P)"
     path: HarMeme_Images
     image_dirs: [harmeme_images_covid_19, harmeme_images_us_pol]
     ocr_languages: [en]
@@ -83,7 +83,7 @@ datasets:
 
   - name: MUTE
     code: MUTE
-    full_name: "MUTE - multimodal Bengali / code-mixed hateful memes"
+    full_name: "MUTE - hateful memes in Bengali and code-mixed Bengali-English"
     path: MUTE
     image_dirs: [Memes]
     ocr_languages: [bn, en]
@@ -107,7 +107,7 @@ datasets:
 
   - name: MemoSen
     code: MEMO
-    full_name: "MemoSen - Bengali / code-mixed memes with sentiment labels"
+    full_name: "MemoSen - sentiment of memes in Bengali and code-mixed Bengali-English"
     path: MemoSen
     image_dirs: [Memes]
     ocr_languages: [bn, en]

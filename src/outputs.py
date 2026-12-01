@@ -322,74 +322,86 @@ def write_csv(rows: list[dict], path: Path) -> None:
 
 # --------------------------------------------------------------------------- README.md
 def write_readme_md(cfg: dict, run_info: dict, rows: list[dict], path: Path) -> None:
-    user, repo, branch = github_parts(cfg)
-    n = cfg["processing"]["size"]
+    p = cfg["processing"]
+    n = p["size"]
+    mode = run_info.get("mode", p["mode"])
+    sharpen_on = run_info.get("sharpen", p["sharpen"]["enabled"])
+    languages = {"en": "English", "bn": "Bengali"}
+    numbers = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six"}
     counts, labelled = {}, {}
     for r in rows:
         counts[r["Dataset"]] = counts.get(r["Dataset"], 0) + 1
         if r.get("Type"):
             labelled[r["Dataset"]] = labelled.get(r["Dataset"], 0) + 1
-    L = []
-    L.append("# HAMLET: Human vs AI Meme Labelling Evaluation Test\n")
-    L.append("*To offend or not to offend.*\n")
-    L.append("This repo holds the memes for our thesis, which compares how humans and AI models judge whether a meme is offensive. "
-             f"Every meme is resized to {n}x{n} {cfg['processing']['image_format'].upper()}. "
-             "The master sheet (`memes_master.xlsx`, with the same data in `memes_master.csv`) has one row per meme "
-             "and links each row to its image on GitHub.\n")
-    L.append(f"_Generated {run_info.get('generated', date.today().isoformat())}._\n")
-    L.append("## Contents\n")
-    L.append("| Dataset | Full name | Images | With a label | OCR languages |\n|---|---|---|---|---|")
+    k = len(cfg["datasets"])
+
+    L = ["# HAMLET: Human vs AI Meme Labelling Evaluation Test\n", "*To offend or not to offend.*\n"]
+    L.append("This repository contains the meme data for our thesis, which compares how humans and AI models "
+             f"judge offensive content in memes. It brings together {numbers.get(k, k)} public "
+             f"dataset{'s' if k != 1 else ''}. Every image has been standardised to {n}x{n} "
+             f"{p['image_format'].upper()}, and every meme is described in one master sheet "
+             "(`memes_master.xlsx`, also provided as `memes_master.csv`).\n")
+
+    L.append("## Datasets\n")
+    L.append("| Dataset | Description | Memes | Labelled | Text languages |\n|---|---|---|---|---|")
     for ds in cfg["datasets"]:
-        L.append(f"| {ds['name']} | {ds['full_name']} | {counts.get(ds['name'], 0):,} | "
-                 f"{labelled.get(ds['name'], 0):,} | {', '.join(ds['ocr_languages'])} |")
+        desc = ds["full_name"].split(" - ", 1)[-1]
+        desc = desc[:1].upper() + desc[1:]
+        langs = ", ".join(languages.get(c, c) for c in ds["ocr_languages"])
+        L.append(f"| {ds['name']} | {desc} | {counts.get(ds['name'], 0):,} | {labelled.get(ds['name'], 0):,} | {langs} |")
     L.append("")
-    L.append("```\nimages/<Dataset>/<CODE>_00001.png   processed images\nmemes_master.xlsx                    master sheet (Memes and README sheets)\n"
-             "memes_master.csv                     same data as CSV, UTF-8 with BOM\nnotebooks/load_dataset.ipynb         loads the data in Colab or Kaggle\n"
-             "src/                                 pipeline code, config.yaml, requirements.txt\nqa/                                  contact sheets, sharpen test, check results\n```\n")
-    L.append("## Sources and citations\n")
-    L.append("Please cite the original datasets when you use this data. The images and labels belong to their authors and are shared here only for research.\n")
+    names = {ds["name"] for ds in cfg["datasets"]}
+    if {"MUTE", "MemoSen"} <= names:
+        L.append("MemoSen uses the same images as MUTE, annotated for sentiment instead of hate. "
+                 "The two copies of each meme share a value in `Dup_Group`.\n")
+
+    L.append("## Repository structure\n")
+    L.append("```\nimages/<Dataset>/   processed images, named <CODE>_00001.png\n"
+             "memes_master.xlsx   master sheet\n"
+             "memes_master.csv    master sheet in CSV format (UTF-8)\n"
+             "notebooks/          notebook for loading the data\n"
+             "src/                processing code and configuration\n"
+             "qa/                 quality-check outputs\n```\n")
+
+    L.append("## Labels\n")
+    L.append("Each dataset keeps its original label in the `Type` column. `Binary_Label` gives a common label across "
+             "datasets: 1 for offensive and 0 for not offensive. MemoSen is annotated for sentiment only, so it has "
+             "no binary label. Memes without an annotation in the source files are left unlabelled.\n")
+    L.append("| Dataset | Original label | Type | Binary_Label |\n|---|---|---|---|")
+    for ds in cfg["datasets"]:
+        for raw, m in ds["label_map"].items():
+            L.append(f"| {ds['name']} | {raw} | {m['type']} | {'' if m.get('binary') is None else m['binary']} |")
+    L.append("")
+
+    L.append("## Processing\n")
+    if mode == "pad":
+        resize = (f"Each image was scaled to fit {n}x{n} with Lanczos resampling and padded with the median "
+                  "colour of its border, so no image was stretched or cropped.")
+    else:
+        resize = f"Each image was resized to {n}x{n} ({mode} mode, Lanczos resampling)."
+    if sharpen_on:
+        resize += " A mild unsharp mask was applied after resizing."
+    steps = [
+        "Images were loaded with Pillow, corrected for EXIF orientation and converted to RGB. "
+        "Only the first frame of animated GIFs was kept.",
+        resize,
+        "Text was extracted with EasyOCR from both the original and the resized image. The similarity between "
+        f"the two is recorded as `Readability`, and memes below {p['readability_threshold']} are flagged in "
+        "`Low_Readability`.",
+        "Near-duplicates were found with a perceptual hash (Hamming distance of "
+        f"{p['phash_max_distance']} or less), within and across datasets. They are marked in the sheet, not removed.",
+        "Files were renamed to `<CODE>_<number>` in the natural order of the original file names.",
+    ]
+    for i, s in enumerate(steps, 1):
+        L.append(f"{i}. {s}")
+    L.append("")
+
+    L.append("## Citation\n")
+    L.append("The images and annotations belong to their original authors and are shared here for research purposes "
+             "only. If you use this data, please cite the original papers:\n")
     for ds in cfg["datasets"]:
         L.append(f"- **{ds['name']}**: {ds['citation']}")
     L.append("")
-    L.append("## Label mapping\n")
-    L.append("`Type` is the dataset's own label in lower case. `Binary_Label`: 1 = offensive, 0 = not offensive. "
-             "Memes without a label in the dataset files have both columns blank. "
-             "MemoSen labels sentiment, not offence, so its Binary_Label is blank.\n")
-    L.append("| Dataset | Raw label | Type | Binary_Label |\n|---|---|---|---|")
-    for ds in cfg["datasets"]:
-        for raw, m in ds["label_map"].items():
-            L.append(f"| {ds['name']} | `{raw}` | {m['type']} | {'' if m.get('binary') is None else m['binary']} |")
-    L.append("")
-    L.append("## Processing steps\n")
-    for k, v in _processing_lines(cfg, run_info):
-        L.append(f"- **{k.strip()}**: {v}")
-    L.append("")
-    L.append("## Columns\n")
-    L.append("The first five columns (`File_Name`, `Format`, `Sentiment`, `Dataset`, `Type`) were set by our supervisor and stay in this order.\n")
-    L.append("| Column | Description |\n|---|---|")
-    for c, d in column_docs(cfg).items():
-        L.append(f"| `{c}` | {d} |")
-    L.append("")
-    L.append("## Loading in Google Colab or Kaggle\n")
-    L.append("Open `notebooks/load_dataset.ipynb`. While the repo is private, the notebook needs a GitHub token, "
-             "which it reads from Colab or Kaggle secrets. The token is never written into the notebook.\n")
-    L.append("1. Create a fine-grained GitHub personal access token with **read-only Contents** access to this repo.")
-    L.append("2. **Colab:** open Secrets (key icon), add `GITHUB_TOKEN` and turn on notebook access. "
-             "**Kaggle:** Add-ons > Secrets, add `GITHUB_TOKEN`, attach it to the notebook, and turn Internet on.")
-    L.append("3. Run the notebook. It clones the repo and loads the CSV:\n")
-    L.append("```python\nimport pandas as pd\n"
-             f"df = pd.read_csv('{repo}/memes_master.csv', encoding='utf-8-sig')\n"
-             "offensive_mute = df[(df.Dataset == 'MUTE') & (df.Binary_Label == 1)]\n```\n")
-    L.append("## Reproducing\n")
-    L.append("The raw datasets are not in this repo. Extract them next to this folder (the paths are set in `src/config.yaml`), then run:\n")
-    L.append("```bash\npython -m venv .venv\n.venv\\Scripts\\pip install -r src/requirements.txt\n"
-             "python src/pipeline.py --limit 20     # quick test on 20 memes per dataset\npython src/pipeline.py                # full run (cached, can be resumed)\n"
-             "python src/pipeline.py --only excel   # rebuild the sheet and links from the cache\n```\n")
-    L.append("Both the full run and `--only excel` read the annotation files and `label_map` again, "
-             "so a changed label file or label mapping only needs `--only excel`.\n")
-    L.append("Options: `--mode pad|stretch|crop` (default pad), `--sharpen` (mild UnsharpMask, off by default), "
-             "`--datasets HARM MUTE`, `--no-sharpen-qa` (skip the sharpen test image, which needs OCR).\n")
-    L.append(f"Repo: https://github.com/{user}/{repo} (branch `{branch}`)\n")
     path.write_text("\n".join(L), encoding="utf-8")
 
 
