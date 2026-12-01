@@ -8,7 +8,6 @@ from __future__ import annotations
 import csv
 import json
 import re
-from datetime import date
 from pathlib import Path
 from urllib.parse import quote
 
@@ -34,42 +33,6 @@ COLUMNS = [
 
 SENTIMENT_CHOICES = ["positive", "negative", "neutral"]
 CATEGORY_CHOICES = ["religious", "political", "gender", "other"]
-
-
-def column_docs(cfg: dict) -> dict[str, str]:
-    p = cfg["processing"]
-    n = p["size"]
-    return {
-        "File_Name": f"New file name, <CODE>_<5-digit number>.png. Numbers follow the natural sort order of the original file names. The cell links to the image on GitHub.",
-        "Format": "File format of the processed image (PNG).",
-        "Sentiment": "Left blank, to be filled in by hand. Choices: " + ", ".join(SENTIMENT_CHOICES) + ".",
-        "Dataset": "Short name of the source dataset. It is also the folder name under images/.",
-        "Type": "The dataset's own label in lower case (see Label mapping).",
-        "Content_Category": "Left blank, to be filled in by hand. Choices: " + ", ".join(CATEGORY_CHOICES) + ".",
-        "Binary_Label": "1 = offensive, 0 = not offensive, from label_map in config.yaml. Blank if the meme has no label, or if the dataset's labels are not about offence (MemoSen labels sentiment).",
-        "Original_Label": "The label exactly as written in the dataset's annotation file.",
-        "Target": "Who the meme is aimed at, as given by the dataset (HarMeme only: individual, organization, community or society). If the authors list more than one target, only the first is kept. Blank if none.",
-        "OCR_Text": "Text read by EasyOCR from the original full-size image. Paragraphs are in reading order, one per line.",
-        "OCR_Confidence": "Mean EasyOCR confidence over all detected text boxes, from 0 to 1. Blank if no text was found.",
-        "Original_Text": "Meme text supplied with the dataset (MUTE: Captions, HarMeme: text). Blank if the dataset gives none.",
-        "OCR_Match": "Similarity from 0 to 1 between OCR_Text and Original_Text (normalised Levenshtein, rapidfuzz). Both texts are normalised first: Unicode NFC, case folding, punctuation and symbols replaced by spaces, repeated spaces collapsed. Blank if there is no Original_Text.",
-        "Readability": f"Similarity (same measure) between the OCR of the {n}x{n} image and the OCR of the original. It shows how much text is still readable after resizing. Blank if no text was found in the original.",
-        "Low_Readability": f"TRUE when Readability is below {p['readability_threshold']}. This is only a flag. No meme is removed.",
-        "Upscaled": f"TRUE when the image had to be enlarged (longest side under {n} px, pad mode).",
-        "Duplicate_Of": f"Earlier images, in any dataset, whose perceptual hash (imagehash.phash) differs by at most {p['phash_max_distance']} bits (Hamming distance). Datasets count in config order. Closest first. Blank if there is no earlier duplicate. Duplicates are kept.",
-        "Original_File_Name": "Original file path, relative to the dataset folder.",
-        "Original_Width": "Width of the original image in pixels, after fixing the EXIF rotation.",
-        "Original_Height": "Height of the original image in pixels, after fixing the EXIF rotation.",
-        "GitHub_URL": "Link to the image page on GitHub (the same link as File_Name).",
-        "Raw_URL": "Direct link to the image file (raw.githubusercontent.com), for loading it from code.",
-        "Scale": "Resize factor applied to the original. Pad mode: size / max(width, height). Crop mode: size / min(width, height). Blank in stretch mode.",
-        "Pad_Left": "Padding added on the left, in pixels (pad mode). A negative value is the number of pixels cut off (crop mode). Original x = (x - Pad_Left) / Scale.",
-        "Pad_Top": "Padding added on top, in pixels (pad mode). A negative value is the number of pixels cut off (crop mode). Original y = (y - Pad_Top) / Scale.",
-        "Split": "The dataset's own split (train, val/valid or test), from the annotation file that gave the label. Blank if the meme has no label or the dataset has no official split (MemoSen).",
-        "Dup_Group": "Group of near-duplicate memes, named after its earliest File_Name. Every member, the earliest one included, has the same value. Blank if the meme has no duplicates. Keep a whole group in the same split.",
-        "Text_Script": "Script of the meme text (Original_Text if there is one, else OCR_Text). bengali or english when at least 80% of the letters are in that script, mixed otherwise, none when there are fewer than 3 letters.",
-        "PHash": "64-bit perceptual hash (hex) of the cleaned original image. Used to find duplicates across datasets and across team members' sheets.",
-    }
 
 
 WIDTHS = {
@@ -223,33 +186,79 @@ def write_excel(cfg: dict, rows: list[dict], run_info: dict, path: Path) -> None
     tmp.replace(path)
 
 
-def _processing_lines(cfg: dict, run_info: dict) -> list[tuple[str, str]]:
+def _readme_parts(cfg: dict, run_info: dict, rows: list[dict]) -> dict:
+    """Text shared by README.md and the README sheet of the Excel file."""
     p = cfg["processing"]
     n = p["size"]
-    sh = p["sharpen"]
     mode = run_info.get("mode", p["mode"])
-    sharpen_on = run_info.get("sharpen", sh["enabled"])
-    return [
-        ("1. Load and clean", "Opened with Pillow. EXIF rotation is fixed (ImageOps.exif_transpose). Transparent images are placed on white. Palette, CMYK and grayscale images are converted to RGB. Animated GIFs keep only the first frame. Files that cannot be read are logged and skipped."),
-        ("   Duplicates", f"A 64-bit perceptual hash (imagehash.phash) is taken of each cleaned original. Two images count as duplicates when their hashes differ by {p['phash_max_distance']} bits or fewer, in the same dataset or across datasets. They are listed in Duplicate_Of and never deleted."),
-        ("2. OCR (original)", f"EasyOCR on the original full-size image, with the languages set for each dataset. Text boxes are grouped into paragraphs (x_ths={p['ocr']['paragraph_x_ths']}, y_ths={p['ocr']['paragraph_y_ths']}) in reading order. Device: {run_info.get('ocr_device', '?')}. Results are cached in cache/ocr_<dataset>.jsonl."),
-        ("3. Resize", f"Mode: {mode}. In pad mode the image is scaled by {n}/max(w, h) with Lanczos resampling (also when it is enlarged, then Upscaled = TRUE), centred, and padded to {n}x{n}. The padding is one solid colour: the median colour of the outer {p['pad_border_px']}-px border of the original, with white as a fallback. Nothing is stretched or cropped."),
-        ("   Sharpen", f"{'On' if sharpen_on else 'Off'}. UnsharpMask with radius={sh['radius']}, percent={sh['percent']}, threshold={sh['threshold']}, applied to the resized image before padding."),
-        ("4. Readability", f"EasyOCR is run again on the {n}x{n} image. Readability is its similarity to the OCR of the original. Low_Readability is TRUE below {p['readability_threshold']}."),
-        ("5. Format and naming", f"{p['image_format'].upper()}" + (" (lossless, optimize=True)." if p["image_format"] == "png" else f", quality {p['jpeg_quality']}.") + " Files are named <CODE>_<00001>, numbered in natural sort order of the original file names, so the names are the same on every run."),
-        ("6. Labels", "Type is the dataset's label in lower case. Binary_Label comes from label_map in config.yaml. Target is copied from the dataset where it exists. Sentiment and Content_Category are left blank, with dropdowns."),
-        ("Similarity measure", "rapidfuzz.distance.Levenshtein.normalized_similarity, after this normalisation: Unicode NFC, case folding, punctuation and symbols replaced by spaces, repeated spaces collapsed."),
-    ]
+    sharpen_on = run_info.get("sharpen", p["sharpen"]["enabled"])
+    languages = {"en": "English", "bn": "Bengali"}
+    numbers = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six"}
+    counts, labelled = {}, {}
+    for r in rows:
+        counts[r["Dataset"]] = counts.get(r["Dataset"], 0) + 1
+        if r.get("Type"):
+            labelled[r["Dataset"]] = labelled.get(r["Dataset"], 0) + 1
+    k = len(cfg["datasets"])
+
+    datasets = []
+    for ds in cfg["datasets"]:
+        desc = ds["full_name"].split(" - ", 1)[-1]
+        datasets.append((ds["name"], desc[:1].upper() + desc[1:], counts.get(ds["name"], 0),
+                         labelled.get(ds["name"], 0), ", ".join(languages.get(c, c) for c in ds["ocr_languages"])))
+    names = {ds["name"] for ds in cfg["datasets"]}
+
+    if mode == "pad":
+        resize = (f"Each image was scaled to fit {n}x{n} with Lanczos resampling and padded with the median "
+                  "colour of its border, so no image was stretched or cropped.")
+    else:
+        resize = f"Each image was resized to {n}x{n} ({mode} mode, Lanczos resampling)."
+    if sharpen_on:
+        resize += " A mild unsharp mask was applied after resizing."
+
+    return {
+        "title": "HAMLET: Human vs AI Meme Labelling Evaluation Test",
+        "tagline": "To offend or not to offend.",
+        "intro": ("This repository contains the meme data for our thesis, which compares how humans and AI models "
+                  f"judge offensive content in memes. It brings together {numbers.get(k, k)} public "
+                  f"dataset{'s' if k != 1 else ''}. Every image has been standardised to {n}x{n} "
+                  f"{p['image_format'].upper()}, and every meme is described in one master sheet "
+                  "(memes_master.xlsx, also provided as memes_master.csv)."),
+        "datasets": datasets,
+        "same_images": ("MemoSen uses the same images as MUTE, annotated for sentiment instead of hate. "
+                        "The two copies of each meme share a value in Dup_Group.")
+                       if {"MUTE", "MemoSen"} <= names else None,
+        "labels": ("Each dataset keeps its original label in the Type column. Binary_Label gives a common label "
+                   "across datasets: 1 for offensive and 0 for not offensive. MemoSen is annotated for sentiment "
+                   "only, so it has no binary label. Memes without an annotation in the source files are left "
+                   "unlabelled."),
+        "label_rows": [(ds["name"], raw, m["type"], m.get("binary"))
+                       for ds in cfg["datasets"] for raw, m in ds["label_map"].items()],
+        "steps": [
+            "Images were loaded with Pillow, corrected for EXIF orientation and converted to RGB. "
+            "Only the first frame of animated GIFs was kept.",
+            resize,
+            "Text was extracted with EasyOCR from both the original and the resized image. The similarity between "
+            f"the two is recorded as Readability, and memes below {p['readability_threshold']} are flagged in "
+            "Low_Readability.",
+            "Near-duplicates were found with a perceptual hash (Hamming distance of "
+            f"{p['phash_max_distance']} or less), within and across datasets. They are marked in the sheet, "
+            "not removed.",
+            "Files were renamed to <CODE>_<number> in the natural order of the original file names.",
+        ],
+        "citation": ("The images and annotations belong to their original authors and are shared here for research "
+                     "purposes only. If you use this data, please cite the original papers:"),
+        "citations": [(ds["name"], ds["citation"]) for ds in cfg["datasets"]],
+    }
 
 
 def _write_readme_sheet(ws, cfg: dict, run_info: dict, rows: list[dict]) -> None:
+    t = _readme_parts(cfg, run_info, rows)
     bold = Font(bold=True)
-    h = Font(bold=True, size=13)
+    head = Font(bold=True, size=13)
     wrap = Alignment(wrap_text=True, vertical="top")
-    ws.column_dimensions["A"].width = 26
-    ws.column_dimensions["B"].width = 34
-    ws.column_dimensions["C"].width = 22
-    ws.column_dimensions["D"].width = 90
+    for col, width in zip("ABCDE", (16, 62, 12, 12, 20)):
+        ws.column_dimensions[col].width = width
 
     def put(*vals, font=None):
         ws.append(list(vals))
@@ -258,47 +267,41 @@ def _write_readme_sheet(ws, cfg: dict, run_info: dict, rows: list[dict]) -> None
             if font:
                 c.font = font
 
-    put("HAMLET master sheet", font=Font(bold=True, size=15))
-    put("Generated", run_info.get("generated", date.today().isoformat()))
-    put("Rows", len(rows))
-    put("About", "One row per processed meme. The first five columns (File_Name, Format, Sentiment, Dataset, Type) "
-                 "were set by our supervisor and stay in this order. The other columns come from the datasets or the pipeline.")
-    ws.merge_cells(start_row=ws.max_row, start_column=2, end_row=ws.max_row, end_column=4)
-    ws.row_dimensions[ws.max_row].height = 30
+    def para(text, first_col=1, height=30, label=None):
+        vals = [label] if first_col == 2 else []
+        ws.append(vals + [text])
+        ws.merge_cells(start_row=ws.max_row, start_column=first_col, end_row=ws.max_row, end_column=5)
+        for c in ws[ws.max_row]:
+            c.alignment = wrap
+        ws.row_dimensions[ws.max_row].height = height
+
+    put(t["title"], font=Font(bold=True, size=15))
+    put(t["tagline"], font=Font(italic=True))
+    para(t["intro"], height=45)
     put()
-    put("Columns", font=h)
-    put("Column", "Description", font=bold)
-    for c, d in column_docs(cfg).items():
-        ws.append([c, d])
-        ws.merge_cells(start_row=ws.max_row, start_column=2, end_row=ws.max_row, end_column=4)
-        for cell in ws[ws.max_row]:
-            cell.alignment = wrap
-        ws.row_dimensions[ws.max_row].height = 30 if len(d) > 110 else 15
+    put("Datasets", font=head)
+    put("Dataset", "Description", "Memes", "Labelled", "Text languages", font=bold)
+    for row in t["datasets"]:
+        put(*row)
+        for col in (3, 4):
+            ws.cell(ws.max_row, col).number_format = "#,##0"
+    if t["same_images"]:
+        para(t["same_images"])
     put()
-    put("Label mapping (label_map in config.yaml)", font=h)
-    put("Dataset", "Raw label (Original_Label)", "Type", "Binary_Label (1 = offensive)", font=bold)
-    for ds in cfg["datasets"]:
-        for raw, m in ds["label_map"].items():
-            put(ds["name"], raw, m["type"], m.get("binary"))
+    put("Labels", font=head)
+    para(t["labels"], height=45)
+    put("Dataset", "Original label", "Type", "Binary_Label", font=bold)
+    for row in t["label_rows"]:
+        put(*row)
     put()
-    put("Processing steps", font=h)
-    for k, v in _processing_lines(cfg, run_info):
-        ws.append([k, v])
-        ws.merge_cells(start_row=ws.max_row, start_column=2, end_row=ws.max_row, end_column=4)
-        for cell in ws[ws.max_row]:
-            cell.alignment = wrap
-        ws.row_dimensions[ws.max_row].height = 45
+    put("Processing", font=head)
+    for i, s in enumerate(t["steps"], 1):
+        para(s, first_col=2, height=30, label=f"{i}.")
     put()
-    put("Datasets and citations", font=h)
-    put("Dataset", "Full name", "OCR languages", "Citation", font=bold)
-    for ds in cfg["datasets"]:
-        put(ds["name"], ds["full_name"], ", ".join(ds["ocr_languages"]), ds["citation"])
-        ws.row_dimensions[ws.max_row].height = 48
-    put()
-    put("Links", font=h)
-    user, repo, branch = github_parts(cfg)
-    put("GitHub repo", f"https://github.com/{user}/{repo} (branch {branch})")
-    put("Rebuild links", "After changing github_user, github_repo or branch in src/config.yaml, run: python src/pipeline.py --only excel")
+    put("Citation", font=head)
+    para(t["citation"])
+    for name, cite in t["citations"]:
+        para(cite, first_col=2, height=48, label=name)
 
 
 # --------------------------------------------------------------------------- CSV
@@ -322,39 +325,16 @@ def write_csv(rows: list[dict], path: Path) -> None:
 
 # --------------------------------------------------------------------------- README.md
 def write_readme_md(cfg: dict, run_info: dict, rows: list[dict], path: Path) -> None:
-    p = cfg["processing"]
-    n = p["size"]
-    mode = run_info.get("mode", p["mode"])
-    sharpen_on = run_info.get("sharpen", p["sharpen"]["enabled"])
-    languages = {"en": "English", "bn": "Bengali"}
-    numbers = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six"}
-    counts, labelled = {}, {}
-    for r in rows:
-        counts[r["Dataset"]] = counts.get(r["Dataset"], 0) + 1
-        if r.get("Type"):
-            labelled[r["Dataset"]] = labelled.get(r["Dataset"], 0) + 1
-    k = len(cfg["datasets"])
-
-    L = ["# HAMLET: Human vs AI Meme Labelling Evaluation Test\n", "*To offend or not to offend.*\n"]
-    L.append("This repository contains the meme data for our thesis, which compares how humans and AI models "
-             f"judge offensive content in memes. It brings together {numbers.get(k, k)} public "
-             f"dataset{'s' if k != 1 else ''}. Every image has been standardised to {n}x{n} "
-             f"{p['image_format'].upper()}, and every meme is described in one master sheet "
-             "(`memes_master.xlsx`, also provided as `memes_master.csv`).\n")
-
+    t = _readme_parts(cfg, run_info, rows)
+    code = lambda s: s.replace("memes_master.xlsx", "`memes_master.xlsx`").replace("memes_master.csv", "`memes_master.csv`")
+    L = [f"# {t['title']}\n", f"*{t['tagline']}*\n", code(t["intro"]) + "\n"]
     L.append("## Datasets\n")
     L.append("| Dataset | Description | Memes | Labelled | Text languages |\n|---|---|---|---|---|")
-    for ds in cfg["datasets"]:
-        desc = ds["full_name"].split(" - ", 1)[-1]
-        desc = desc[:1].upper() + desc[1:]
-        langs = ", ".join(languages.get(c, c) for c in ds["ocr_languages"])
-        L.append(f"| {ds['name']} | {desc} | {counts.get(ds['name'], 0):,} | {labelled.get(ds['name'], 0):,} | {langs} |")
+    for name, desc, n, lab, langs in t["datasets"]:
+        L.append(f"| {name} | {desc} | {n:,} | {lab:,} | {langs} |")
     L.append("")
-    names = {ds["name"] for ds in cfg["datasets"]}
-    if {"MUTE", "MemoSen"} <= names:
-        L.append("MemoSen uses the same images as MUTE, annotated for sentiment instead of hate. "
-                 "The two copies of each meme share a value in `Dup_Group`.\n")
-
+    if t["same_images"]:
+        L.append(t["same_images"].replace("Dup_Group", "`Dup_Group`") + "\n")
     L.append("## Repository structure\n")
     L.append("```\nimages/<Dataset>/   processed images, named <CODE>_00001.png\n"
              "memes_master.xlsx   master sheet\n"
@@ -362,45 +342,22 @@ def write_readme_md(cfg: dict, run_info: dict, rows: list[dict], path: Path) -> 
              "notebooks/          notebook for loading the data\n"
              "src/                processing code and configuration\n"
              "qa/                 quality-check outputs\n```\n")
-
     L.append("## Labels\n")
-    L.append("Each dataset keeps its original label in the `Type` column. `Binary_Label` gives a common label across "
-             "datasets: 1 for offensive and 0 for not offensive. MemoSen is annotated for sentiment only, so it has "
-             "no binary label. Memes without an annotation in the source files are left unlabelled.\n")
+    L.append(t["labels"].replace("Type column", "`Type` column").replace("Binary_Label gives", "`Binary_Label` gives") + "\n")
     L.append("| Dataset | Original label | Type | Binary_Label |\n|---|---|---|---|")
-    for ds in cfg["datasets"]:
-        for raw, m in ds["label_map"].items():
-            L.append(f"| {ds['name']} | {raw} | {m['type']} | {'' if m.get('binary') is None else m['binary']} |")
+    for name, raw, typ, binary in t["label_rows"]:
+        L.append(f"| {name} | {raw} | {typ} | {'' if binary is None else binary} |")
     L.append("")
-
     L.append("## Processing\n")
-    if mode == "pad":
-        resize = (f"Each image was scaled to fit {n}x{n} with Lanczos resampling and padded with the median "
-                  "colour of its border, so no image was stretched or cropped.")
-    else:
-        resize = f"Each image was resized to {n}x{n} ({mode} mode, Lanczos resampling)."
-    if sharpen_on:
-        resize += " A mild unsharp mask was applied after resizing."
-    steps = [
-        "Images were loaded with Pillow, corrected for EXIF orientation and converted to RGB. "
-        "Only the first frame of animated GIFs was kept.",
-        resize,
-        "Text was extracted with EasyOCR from both the original and the resized image. The similarity between "
-        f"the two is recorded as `Readability`, and memes below {p['readability_threshold']} are flagged in "
-        "`Low_Readability`.",
-        "Near-duplicates were found with a perceptual hash (Hamming distance of "
-        f"{p['phash_max_distance']} or less), within and across datasets. They are marked in the sheet, not removed.",
-        "Files were renamed to `<CODE>_<number>` in the natural order of the original file names.",
-    ]
-    for i, s in enumerate(steps, 1):
+    for i, s in enumerate(t["steps"], 1):
+        s = (s.replace("as Readability", "as `Readability`").replace("in Low_Readability", "in `Low_Readability`")
+              .replace("<CODE>_<number>", "`<CODE>_<number>`"))
         L.append(f"{i}. {s}")
     L.append("")
-
     L.append("## Citation\n")
-    L.append("The images and annotations belong to their original authors and are shared here for research purposes "
-             "only. If you use this data, please cite the original papers:\n")
-    for ds in cfg["datasets"]:
-        L.append(f"- **{ds['name']}**: {ds['citation']}")
+    L.append(t["citation"] + "\n")
+    for name, cite in t["citations"]:
+        L.append(f"- **{name}**: {cite}")
     L.append("")
     path.write_text("\n".join(L), encoding="utf-8")
 
