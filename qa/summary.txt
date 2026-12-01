@@ -2,7 +2,7 @@
 ========================================================================
 SUMMARY
 ========================================================================
-HarMeme  rows  7096 | failed   0 | labelled   354 | duplicates  731 | upscaled  2002 | low readability  1755 | mean OCR_Match 0.672 (n=354)
+HarMeme  rows  7096 | failed   0 | labelled  7013 | duplicates  731 | upscaled  2002 | low readability  1755 | mean OCR_Match 0.760 (n=7014)
          mean Readability 0.746
 MUTE     rows  4369 | failed   0 | labelled  4156 | duplicates   79 | upscaled     1 | low readability  2118 | mean OCR_Match 0.711 (n=4156)
          mean Readability 0.586
@@ -22,4 +22,4 @@ OK   CSV (UTF-8 BOM) rows = 11465
 
 CONFIG TO FILL BEFORE UPLOADING: none (links are final)
 errors/warnings log: B:\Thesis\my part of datasets\processed\logs\errors.log
-elapsed: 471 s
+elapsed: 226 s

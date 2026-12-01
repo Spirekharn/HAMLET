@@ -14,6 +14,17 @@ venv/
 .idea/
 .vscode/
 
+# thesis study files, kept on this PC only
+src/thesis/
+src/thesis_pipeline.py
+src/study.yaml
+study/
+docs/
+
+# reports written by src/inspect_datasets.py
+inspect_report.txt
+config_suggested.yaml
+
 # original (raw) dataset folders - never commit them
 # (anchored with a leading / so images/<Dataset>/ is NOT ignored)
 /HarMeme_Images/

@@ -2,7 +2,7 @@
 
     python src/pipeline.py                      # everything (resumable; caches OCR + images)
     python src/pipeline.py --limit 20           # 20 images per dataset (deterministic sample)
-    python src/pipeline.py --only excel         # rebuild xlsx/csv/README/notebook/links from cache
+    python src/pipeline.py --only excel         # rebuild xlsx/csv/README/notebook/links from cache (labels are re-read)
     python src/pipeline.py --mode crop --sharpen --datasets MUTE
 
 Raw dataset folders are only ever opened for reading. All output goes to processed/.
@@ -67,7 +67,7 @@ def process_dataset(ds, cfg, mode, sharpen_on, limit, engine, log, out_dir):
         selected = items
 
     if ann:
-        names = {it.src.name.casefold() for it in items}
+        names = {it.src.name.casefold() for it in items} | {it.src.stem.casefold() for it in items}
         orphan = [k for k in ann if k not in names]
         if orphan:
             log.warning(f"[{ds['code']}] {len(orphan)} annotation rows have no image file, e.g. {orphan[:3]}")
@@ -163,12 +163,6 @@ def process_dataset(ds, cfg, mode, sharpen_on, limit, engine, log, out_dir):
                 r2 = {"text": None, "conf": None}
 
         # ---- Step 6: labels
-        a = ann.get(it.src.name.casefold())
-        if a is None and ann:
-            log.warning(f"{tag}: no label row in the annotation files - Type/Binary_Label blank")
-        a = a or {}
-        type_, binary = map_label(ds, a.get("label_raw"), log, it.rel)
-        orig_text = a.get("text") or None
         ocr_text = r1.get("text")
         readability = None
         if normalize_text(ocr_text) and r2.get("text") is not None:  # blank when no text in original
@@ -179,15 +173,9 @@ def process_dataset(ds, cfg, mode, sharpen_on, limit, engine, log, out_dir):
             "Format": output_format_label(cfg),
             "Sentiment": "",
             "Dataset": ds["name"],
-            "Type": type_,
             "Content_Category": "",
-            "Binary_Label": binary,
-            "Original_Label": a.get("label_raw"),
-            "Target": (a.get("target_raw") or "").strip().casefold() or None,
             "OCR_Text": ocr_text,
             "OCR_Confidence": r1.get("conf"),
-            "Original_Text": orig_text,
-            "OCR_Match": similarity(ocr_text or "", orig_text) if orig_text else None,
             "Readability": readability,
             "Low_Readability": readability is not None and readability < thr,
             "Upscaled": bool(o["upscaled"]),
@@ -202,7 +190,7 @@ def process_dataset(ds, cfg, mode, sharpen_on, limit, engine, log, out_dir):
             "_number": it.number,
             "_phash": meta["phash"],
             "_ocr_small_text": r2.get("text"),
-            "_split": a.get("split"),
+            **label_fields(ds, ann, it.rel, ocr_text, log, tag),
         })
 
     for c in (src_cache, out_cache, ocr_cache):
@@ -212,22 +200,87 @@ def process_dataset(ds, cfg, mode, sharpen_on, limit, engine, log, out_dir):
     return records, info
 
 
-def mark_duplicates(records: list[dict], cfg: dict) -> None:
+def label_fields(ds: dict, ann: dict, rel: str, ocr_text: str | None, log, tag: str) -> dict:
+    """Label columns of one meme, from the annotation rows and label_map.
+    Used by the full run and by --only excel, so both give the same result."""
+    name = Path(rel).name
+    # label files may list "meme_12.jpg" or just "meme_12" (no extension)
+    a = ann.get(name.casefold()) or ann.get(Path(name).stem.casefold())
+    if a is None and ann:
+        log.warning(f"{tag}: no label row in the annotation files - Type/Binary_Label blank")
+    a = a or {}
+    type_, binary = map_label(ds, a.get("label_raw"), log, rel)
+    orig_text = a.get("text") or None
+    return {
+        "Type": type_,
+        "Binary_Label": binary,
+        "Original_Label": a.get("label_raw"),
+        "Target": (a.get("target_raw") or "").strip().casefold() or None,
+        "Original_Text": orig_text,
+        "OCR_Match": similarity(ocr_text or "", orig_text) if orig_text else None,
+        "_split": a.get("split"),
+    }
+
+
+def refresh_labels(records: list[dict], cfg: dict, log, run_info: dict) -> None:
+    """--only excel: read the annotation files and label_map again, so a changed
+    label file or label_map shows up without a full run."""
+    for ds in cfg["datasets"]:
+        recs = [r for r in records if r["Dataset"] == ds["name"]]
+        if not recs:
+            continue
+        missing = [a["path"] for a in ds["annotations"] if not (ds["_root"] / a["path"]).resolve().exists()]
+        if missing:
+            msg = f"[{ds['code']}] annotation file(s) not found {missing} - keeping the labels from the last full run"
+            log.error(msg)
+            print("  " + msg)
+            continue
+        ann = load_annotations(ds, log)
+        for r in recs:
+            tag = f"[{ds['code']}] {r['Original_File_Name']} -> {r['File_Name']}"
+            r.update(label_fields(ds, ann, r["Original_File_Name"], r.get("OCR_Text"), log, tag))
+        info = run_info.get("datasets", {}).get(ds["name"])
+        if info is not None:
+            info["labelled"] = sum(1 for r in recs if r["Type"])
+
+
+def load_reference_hashes(cfg: dict, log=None) -> list[dict]:
+    """Memes processed elsewhere (e.g. by a teammate), as {File_Name, Dataset, _phash}.
+    They are compared against but never written to this run's sheet."""
+    out, base = [], cfg["_config_path"].parent
+    names_here = {ds["name"] for ds in cfg["datasets"]}
+    for ref in cfg["processing"].get("reference_hashes") or []:
+        path = (base / ref).resolve()
+        if not path.exists():
+            if log:
+                log.error(f"reference hash file not found: {path}")
+            continue
+        import csv
+        with open(path, encoding="utf-8-sig", newline="") as f:
+            for row in csv.DictReader(f):
+                if row.get("PHash") and row.get("Dataset") not in names_here:
+                    out.append({"File_Name": row["File_Name"], "Dataset": row["Dataset"], "_phash": row["PHash"]})
+    return out
+
+
+def mark_duplicates(records: list[dict], cfg: dict, reference: list[dict] | None = None) -> None:
     maxd = cfg["processing"]["phash_max_distance"]
     order_ds = {ds["name"]: i for i, ds in enumerate(cfg["datasets"])}
     recs = sorted(records, key=lambda r: (order_ds.get(r["Dataset"], 999), r["_number"]))
     if not recs:
         return
-    h = np.array([int(r["_phash"], 16) for r in recs], dtype=np.uint64)
+    ref = list(reference or [])        # reference memes count as "earlier" than everything here
+    allr = ref + recs
+    h = np.array([int(r["_phash"], 16) for r in allr], dtype=np.uint64)
     for r in recs:
         r["Duplicate_Of"] = ""
-    for i in range(1, len(recs)):
+    for i in range(max(1, len(ref)), len(allr)):
         d = np.bitwise_count(h[:i] ^ h[i])
         idx = np.nonzero(d <= maxd)[0]
         if idx.size:
             idx = sorted(idx.tolist(), key=lambda j: (int(d[j]), j))
-            names = [recs[j]["File_Name"] for j in idx[:20]]
-            recs[i]["Duplicate_Of"] = "; ".join(names) + (f"; (+{len(idx) - 20} more)" if len(idx) > 20 else "")
+            names = [allr[j]["File_Name"] for j in idx[:20]]
+            allr[i]["Duplicate_Of"] = "; ".join(names) + (f"; (+{len(idx) - 20} more)" if len(idx) > 20 else "")
 
 
 def dir_size(path: Path) -> int:
@@ -271,7 +324,10 @@ def main():
             print(f"  {ds['name']}: {len(recs)} processed, {info['failed']} failed  "
                   f"(decoded {info['decoded']}, resized {info['resized']}, OCR orig {info['ocr_orig']}, OCR {p['size']}px {info['ocr_small']})")
         records = keep + new_records
-        mark_duplicates(records, cfg)
+        reference = load_reference_hashes(cfg, log)
+        if reference:
+            print(f"  comparing against {len(reference)} reference memes for cross-team duplicates")
+        mark_duplicates(records, cfg, reference)
         store["records"] = records
         store["run"].update({"generated": datetime.now().strftime("%Y-%m-%d %H:%M"), "mode": mode,
                              "sharpen": sharpen_on, "ocr_device": engine.device,
@@ -283,6 +339,7 @@ def main():
         if not store["records"]:
             sys.exit("No cache/records.json yet - run the pipeline first.")
         records = store["records"]
+        refresh_labels(records, cfg, log, store["run"])
         store["run"]["generated"] = datetime.now().strftime("%Y-%m-%d %H:%M")
 
     run_info = store["run"]

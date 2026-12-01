@@ -22,6 +22,13 @@ def load_config(path: str | Path | None = None) -> dict:
     path = path.resolve()
     with open(path, encoding="utf-8") as f:
         cfg = yaml.safe_load(f)
+    # optional local settings for the thesis study (study.yaml next to config.yaml)
+    study_file = path.with_name("study.yaml")
+    if "study" not in cfg and study_file.exists():
+        with open(study_file, encoding="utf-8") as f:
+            study = (yaml.safe_load(f) or {}).get("study")
+        if study:
+            cfg["study"] = study
     base = path.parent
     cfg["_config_path"] = path
     cfg["_datasets_root"] = (base / cfg["paths"]["datasets_root"]).resolve()
