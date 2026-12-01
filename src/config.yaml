@@ -120,11 +120,11 @@ datasets:
       label: Label_Sentiment
       target: null
       text: Captions
-    # Sentiment is not a harm label, so Binary_Label is left blank.
+    # Binary_Label: negative = 1, positive and neutral = 0.
     label_map:
-      "positive": {type: "positive"}
-      "negative": {type: "negative"}
-      "neutral":  {type: "neutral"}
+      "positive": {type: "positive", binary: 0}
+      "negative": {type: "negative", binary: 1}
+      "neutral":  {type: "neutral",  binary: 0}
     citation: >-
       Eftekhar Hossain, Omar Sharif and Mohammed Moshiul Hoque. 2022.
       MemoSen: A Multimodal Dataset for Sentiment Analysis of Memes. In Proceedings

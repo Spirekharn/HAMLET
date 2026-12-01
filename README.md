@@ -2,7 +2,7 @@
 
 *To offend or not to offend.*
 
-This repository contains the meme data for our thesis, which compares how humans and AI models judge offensive content in memes. It brings together three public datasets. Every image has been standardised to 240x240 PNG, and every meme is described in one master sheet (`memes_master.xlsx`, also provided as `memes_master.csv`).
+This repository contains the meme data for our thesis, which compares how humans and AI models judge offensive content in memes. It brings together available datasets. Every image has been standardised to 240x240 PNG, and every meme is described in one master sheet (`memes_master.xlsx`, also provided as `memes_master.csv`).
 
 ## Datasets
 
@@ -11,8 +11,6 @@ This repository contains the meme data for our thesis, which compares how humans
 | HarMeme | Harmful memes on COVID-19 (Harm-C) and US politics (Harm-P) | 7,096 | 7,013 | English |
 | MUTE | Hateful memes in Bengali and code-mixed Bengali-English | 4,369 | 4,156 | Bengali, English |
 | MemoSen | Sentiment of memes in Bengali and code-mixed Bengali-English | 4,369 | 4,368 | Bengali, English |
-
-MemoSen uses the same images as MUTE, annotated for sentiment instead of hate. The two copies of each meme share a value in `Dup_Group`.
 
 ## Repository structure
 
@@ -27,7 +25,7 @@ qa/                 quality-check outputs
 
 ## Labels
 
-Each dataset keeps its original label in the `Type` column. `Binary_Label` gives a common label across datasets: 1 for offensive and 0 for not offensive. MemoSen is annotated for sentiment only, so it has no binary label. Memes without an annotation in the source files are left unlabelled.
+Each dataset keeps its original label in the `Type` column. `Binary_Label` puts every dataset on the same 0/1 scale: 1 means offensive, or negative for MemoSen.
 
 | Dataset | Original label | Type | Binary_Label |
 |---|---|---|---|
@@ -36,17 +34,9 @@ Each dataset keeps its original label in the `Type` column. `Binary_Label` gives
 | HarMeme | very harmful | very harmful | 1 |
 | MUTE | hate | hate | 1 |
 | MUTE | not-hate | not-hate | 0 |
-| MemoSen | positive | positive |  |
-| MemoSen | negative | negative |  |
-| MemoSen | neutral | neutral |  |
-
-## Processing
-
-1. Images were loaded with Pillow, corrected for EXIF orientation and converted to RGB. Only the first frame of animated GIFs was kept.
-2. Each image was scaled to fit 240x240 with Lanczos resampling and padded with the median colour of its border, so no image was stretched or cropped.
-3. Text was extracted with EasyOCR from both the original and the resized image. The similarity between the two is recorded as `Readability`, and memes below 0.6 are flagged in `Low_Readability`.
-4. Near-duplicates were found with a perceptual hash (Hamming distance of 5 or less), within and across datasets. They are marked in the sheet, not removed.
-5. Files were renamed to `<CODE>_<number>` in the natural order of the original file names.
+| MemoSen | positive | positive | 0 |
+| MemoSen | negative | negative | 1 |
+| MemoSen | neutral | neutral | 0 |
 
 ## Citation
 

@@ -25,4 +25,4 @@ OK   CSV (UTF-8 BOM) rows = 15834
 
 CONFIG TO FILL BEFORE UPLOADING: none (links are final)
 errors/warnings log: B:\Thesis\my part of datasets\processed\logs\errors.log
-elapsed: 906 s
+elapsed: 163 s

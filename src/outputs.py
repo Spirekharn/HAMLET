@@ -190,62 +190,32 @@ def _readme_parts(cfg: dict, run_info: dict, rows: list[dict]) -> dict:
     """Text shared by README.md and the README sheet of the Excel file."""
     p = cfg["processing"]
     n = p["size"]
-    mode = run_info.get("mode", p["mode"])
-    sharpen_on = run_info.get("sharpen", p["sharpen"]["enabled"])
     languages = {"en": "English", "bn": "Bengali"}
-    numbers = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six"}
     counts, labelled = {}, {}
     for r in rows:
         counts[r["Dataset"]] = counts.get(r["Dataset"], 0) + 1
         if r.get("Type"):
             labelled[r["Dataset"]] = labelled.get(r["Dataset"], 0) + 1
-    k = len(cfg["datasets"])
 
     datasets = []
     for ds in cfg["datasets"]:
         desc = ds["full_name"].split(" - ", 1)[-1]
         datasets.append((ds["name"], desc[:1].upper() + desc[1:], counts.get(ds["name"], 0),
                          labelled.get(ds["name"], 0), ", ".join(languages.get(c, c) for c in ds["ocr_languages"])))
-    names = {ds["name"] for ds in cfg["datasets"]}
-
-    if mode == "pad":
-        resize = (f"Each image was scaled to fit {n}x{n} with Lanczos resampling and padded with the median "
-                  "colour of its border, so no image was stretched or cropped.")
-    else:
-        resize = f"Each image was resized to {n}x{n} ({mode} mode, Lanczos resampling)."
-    if sharpen_on:
-        resize += " A mild unsharp mask was applied after resizing."
 
     return {
         "title": "HAMLET: Human vs AI Meme Labelling Evaluation Test",
         "tagline": "To offend or not to offend.",
         "intro": ("This repository contains the meme data for our thesis, which compares how humans and AI models "
-                  f"judge offensive content in memes. It brings together {numbers.get(k, k)} public "
-                  f"dataset{'s' if k != 1 else ''}. Every image has been standardised to {n}x{n} "
+                  "judge offensive content in memes. It brings together available datasets. "
+                  f"Every image has been standardised to {n}x{n} "
                   f"{p['image_format'].upper()}, and every meme is described in one master sheet "
                   "(memes_master.xlsx, also provided as memes_master.csv)."),
         "datasets": datasets,
-        "same_images": ("MemoSen uses the same images as MUTE, annotated for sentiment instead of hate. "
-                        "The two copies of each meme share a value in Dup_Group.")
-                       if {"MUTE", "MemoSen"} <= names else None,
-        "labels": ("Each dataset keeps its original label in the Type column. Binary_Label gives a common label "
-                   "across datasets: 1 for offensive and 0 for not offensive. MemoSen is annotated for sentiment "
-                   "only, so it has no binary label. Memes without an annotation in the source files are left "
-                   "unlabelled."),
+        "labels": ("Each dataset keeps its original label in the Type column. Binary_Label puts every dataset "
+                   "on the same 0/1 scale: 1 means offensive, or negative for MemoSen."),
         "label_rows": [(ds["name"], raw, m["type"], m.get("binary"))
                        for ds in cfg["datasets"] for raw, m in ds["label_map"].items()],
-        "steps": [
-            "Images were loaded with Pillow, corrected for EXIF orientation and converted to RGB. "
-            "Only the first frame of animated GIFs was kept.",
-            resize,
-            "Text was extracted with EasyOCR from both the original and the resized image. The similarity between "
-            f"the two is recorded as Readability, and memes below {p['readability_threshold']} are flagged in "
-            "Low_Readability.",
-            "Near-duplicates were found with a perceptual hash (Hamming distance of "
-            f"{p['phash_max_distance']} or less), within and across datasets. They are marked in the sheet, "
-            "not removed.",
-            "Files were renamed to <CODE>_<number> in the natural order of the original file names.",
-        ],
         "citation": ("The images and annotations belong to their original authors and are shared here for research "
                      "purposes only. If you use this data, please cite the original papers:"),
         "citations": [(ds["name"], ds["citation"]) for ds in cfg["datasets"]],
@@ -285,18 +255,12 @@ def _write_readme_sheet(ws, cfg: dict, run_info: dict, rows: list[dict]) -> None
         put(*row)
         for col in (3, 4):
             ws.cell(ws.max_row, col).number_format = "#,##0"
-    if t["same_images"]:
-        para(t["same_images"])
     put()
     put("Labels", font=head)
     para(t["labels"], height=45)
     put("Dataset", "Original label", "Type", "Binary_Label", font=bold)
     for row in t["label_rows"]:
         put(*row)
-    put()
-    put("Processing", font=head)
-    for i, s in enumerate(t["steps"], 1):
-        para(s, first_col=2, height=30, label=f"{i}.")
     put()
     put("Citation", font=head)
     para(t["citation"])
@@ -333,8 +297,6 @@ def write_readme_md(cfg: dict, run_info: dict, rows: list[dict], path: Path) -> 
     for name, desc, n, lab, langs in t["datasets"]:
         L.append(f"| {name} | {desc} | {n:,} | {lab:,} | {langs} |")
     L.append("")
-    if t["same_images"]:
-        L.append(t["same_images"].replace("Dup_Group", "`Dup_Group`") + "\n")
     L.append("## Repository structure\n")
     L.append("```\nimages/<Dataset>/   processed images, named <CODE>_00001.png\n"
              "memes_master.xlsx   master sheet\n"
@@ -343,16 +305,10 @@ def write_readme_md(cfg: dict, run_info: dict, rows: list[dict], path: Path) -> 
              "src/                processing code and configuration\n"
              "qa/                 quality-check outputs\n```\n")
     L.append("## Labels\n")
-    L.append(t["labels"].replace("Type column", "`Type` column").replace("Binary_Label gives", "`Binary_Label` gives") + "\n")
+    L.append(t["labels"].replace("Type column", "`Type` column").replace("Binary_Label puts", "`Binary_Label` puts") + "\n")
     L.append("| Dataset | Original label | Type | Binary_Label |\n|---|---|---|---|")
     for name, raw, typ, binary in t["label_rows"]:
         L.append(f"| {name} | {raw} | {typ} | {'' if binary is None else binary} |")
-    L.append("")
-    L.append("## Processing\n")
-    for i, s in enumerate(t["steps"], 1):
-        s = (s.replace("as Readability", "as `Readability`").replace("in Low_Readability", "in `Low_Readability`")
-              .replace("<CODE>_<number>", "`<CODE>_<number>`"))
-        L.append(f"{i}. {s}")
     L.append("")
     L.append("## Citation\n")
     L.append(t["citation"] + "\n")
