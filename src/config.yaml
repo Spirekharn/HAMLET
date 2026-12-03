@@ -129,3 +129,32 @@ datasets:
       Eftekhar Hossain, Omar Sharif and Mohammed Moshiul Hoque. 2022.
       MemoSen: A Multimodal Dataset for Sentiment Analysis of Memes. In Proceedings
       of the Thirteenth Language Resources and Evaluation Conference (LREC 2022).
+
+  - name: MIMOSA
+    code: MIMO
+    full_name: "MIMOSA - aggression memes in Bengali, labelled by aggression target"
+    path: Bengali-Aggression-Memes
+    image_dirs: [Img]
+    ocr_languages: [bn, en]
+    # github.com/shawlyahsan/Bengali-Aggression-Memes, Dataset/ folder only (scripts not copied).
+    # 1,775 images are the same files as MUTE images.
+    annotations:
+      - {path: training_set.csv,   format: csv, split: train}
+      - {path: validation_set.csv, format: csv, split: val}
+      - {path: testing_set.csv,    format: csv, split: test}
+    annotation_fields:
+      image: image_name
+      label: Label
+      target: null
+      text: Captions
+    label_map:
+      "political aggression": {type: "political aggression", binary: 1}
+      "gendered aggression":  {type: "gendered aggression",  binary: 1}
+      "religious aggression": {type: "religious aggression", binary: 1}
+      "others":               {type: "others",               binary: 1}
+      "non-aggressive":       {type: "non-aggressive",       binary: 0}
+    citation: >-
+      Shawly Ahsan, Eftekhar Hossain, Omar Sharif, Avishek Das, Mohammed Moshiul Hoque
+      and M. Ali Akber Dewan. 2024. A Multimodal Framework to Detect Target Aware
+      Aggression in Memes. In Proceedings of the 18th Conference of the European Chapter
+      of the Association for Computational Linguistics (EACL 2024), pages 2487-2500.

@@ -11,6 +11,7 @@ This repository contains the meme data for our thesis, which compares how humans
 | HarMeme | Harmful memes on COVID-19 (Harm-C) and US politics (Harm-P) | 7,096 | 7,013 | English |
 | MUTE | Hateful memes in Bengali and code-mixed Bengali-English | 4,369 | 4,156 | Bengali, English |
 | MemoSen | Sentiment of memes in Bengali and code-mixed Bengali-English | 4,369 | 4,368 | Bengali, English |
+| MIMOSA | Aggression memes in Bengali, labelled by aggression target | 4,848 | 4,848 | Bengali, English |
 
 ## Repository structure
 
@@ -37,6 +38,11 @@ Each dataset keeps its original label in the `Type` column. `Binary_Label` puts 
 | MemoSen | positive | positive | 0 |
 | MemoSen | negative | negative | 1 |
 | MemoSen | neutral | neutral | 0 |
+| MIMOSA | political aggression | political aggression | 1 |
+| MIMOSA | gendered aggression | gendered aggression | 1 |
+| MIMOSA | religious aggression | religious aggression | 1 |
+| MIMOSA | others | others | 1 |
+| MIMOSA | non-aggressive | non-aggressive | 0 |
 
 ## Citation
 
@@ -45,3 +51,4 @@ The images and annotations belong to their original authors and are shared here 
 - **HarMeme**: Shraman Pramanick, Dimitar Dimitrov, Rituparna Mukherjee, Shivam Sharma, Md. Shad Akhtar, Preslav Nakov and Tanmoy Chakraborty. 2021. Detecting Harmful Memes and Their Targets. In Findings of the Association for Computational Linguistics: ACL-IJCNLP 2021.
 - **MUTE**: Eftekhar Hossain, Omar Sharif and Mohammed Moshiul Hoque. 2022. MUTE: A Multimodal Dataset for Detecting Hateful Memes. In Proceedings of the 2nd Conference of the Asia-Pacific Chapter of the ACL and the 12th International Joint Conference on NLP: Student Research Workshop (AACL-IJCNLP 2022).
 - **MemoSen**: Eftekhar Hossain, Omar Sharif and Mohammed Moshiul Hoque. 2022. MemoSen: A Multimodal Dataset for Sentiment Analysis of Memes. In Proceedings of the Thirteenth Language Resources and Evaluation Conference (LREC 2022).
+- **MIMOSA**: Shawly Ahsan, Eftekhar Hossain, Omar Sharif, Avishek Das, Mohammed Moshiul Hoque and M. Ali Akber Dewan. 2024. A Multimodal Framework to Detect Target Aware Aggression in Memes. In Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (EACL 2024), pages 2487-2500.
