@@ -15,6 +15,8 @@ This repository contains the meme data for our thesis, which compares how humans
 
 ## Repository structure
 
+Images are on Hugging Face: [NirvanaPrimarch/HAMLET](https://huggingface.co/datasets/NirvanaPrimarch/HAMLET).
+
 ```
 images/<Dataset>/   processed images, named <CODE>_00001.png
 memes_master.xlsx   master sheet

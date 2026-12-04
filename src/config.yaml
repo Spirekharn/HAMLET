@@ -6,12 +6,11 @@
 
 paths:
   datasets_root: "../.."     # folder that holds the extracted (read-only) dataset folders
-  output_dir: ".."           # the processed/ folder (this is what you push to GitHub)
+  output_dir: ".."           # the processed/ folder
 
-# ---- FILL THESE IN before uploading, then run:  python src/pipeline.py --only excel
-github:
-  github_user: "Spirekharn"
-  github_repo: "HAMLET"
+# where the images are; after a change run:  python src/pipeline.py --only excel
+huggingface:
+  repo_id: "NirvanaPrimarch/HAMLET"
   branch: "main"
 
 processing:

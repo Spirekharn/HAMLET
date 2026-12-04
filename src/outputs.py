@@ -24,7 +24,7 @@ COLUMNS = [
     "OCR_Text", "OCR_Confidence", "Original_Text", "OCR_Match",
     "Readability", "Low_Readability", "Upscaled", "Duplicate_Of",
     "Original_File_Name", "Original_Width", "Original_Height",
-    "GitHub_URL", "Raw_URL",
+    "HF_URL", "Raw_URL",
     # transform parameters (Step 3) so the resize can be reversed
     "Scale", "Pad_Left", "Pad_Top",
     # analysis helpers
@@ -41,34 +41,33 @@ WIDTHS = {
     "OCR_Text": 50, "OCR_Confidence": 14, "Original_Text": 50, "OCR_Match": 11,
     "Readability": 11, "Low_Readability": 15, "Upscaled": 10, "Duplicate_Of": 18,
     "Original_File_Name": 34, "Original_Width": 14, "Original_Height": 15,
-    "GitHub_URL": 40, "Raw_URL": 40, "Scale": 9, "Pad_Left": 9, "Pad_Top": 9,
+    "HF_URL": 40, "Raw_URL": 40, "Scale": 9, "Pad_Left": 9, "Pad_Top": 9,
     "Split": 8, "Dup_Group": 16, "Text_Script": 12, "PHash": 18,
 }
 WRAP_COLS = {"OCR_Text", "Original_Text"}
 
 
-def github_parts(cfg: dict) -> tuple[str, str, str]:
-    g = cfg["github"]
-    return str(g["github_user"]).strip(), str(g["github_repo"]).strip(), str(g["branch"]).strip()
+def hf_parts(cfg: dict) -> tuple[str, str]:
+    h = cfg["huggingface"]
+    return str(h["repo_id"]).strip(), str(h["branch"]).strip()
 
 
 def build_urls(cfg: dict, dataset: str, file_name: str) -> tuple[str, str]:
-    user, repo, branch = github_parts(cfg)
+    """Page link and file link for one image on Hugging Face."""
+    repo_id, branch = hf_parts(cfg)
     rel = f"images/{quote(dataset)}/{quote(file_name)}"
-    u, r, b = quote(user), quote(repo), quote(branch, safe="/")
-    return (f"https://github.com/{u}/{r}/blob/{b}/{rel}",
-            f"https://raw.githubusercontent.com/{u}/{r}/{b}/{rel}")
+    base = f"https://huggingface.co/datasets/{quote(repo_id, safe='/')}"
+    b = quote(branch, safe="")
+    return f"{base}/blob/{b}/{rel}", f"{base}/resolve/{b}/{rel}"
 
 
 def placeholders_left(cfg: dict) -> list[str]:
-    user, repo, branch = github_parts(cfg)
+    repo_id, branch = hf_parts(cfg)
     out = []
-    if not user or user.upper().startswith("YOUR_"):
-        out.append("github.github_user")
-    if not repo or repo.upper().startswith("YOUR_"):
-        out.append("github.github_repo")
+    if repo_id.count("/") != 1 or repo_id.upper().startswith("YOUR_"):
+        out.append("huggingface.repo_id")
     if not branch:
-        out.append("github.branch")
+        out.append("huggingface.branch")
     return out
 
 
@@ -123,7 +122,7 @@ def finalize_rows(cfg: dict, records: list[dict]) -> list[dict]:
     rows = []
     for r in records:
         row = {c: r.get(c) for c in COLUMNS}
-        row["GitHub_URL"], row["Raw_URL"] = build_urls(cfg, r["Dataset"], r["File_Name"])
+        row["HF_URL"], row["Raw_URL"] = build_urls(cfg, r["Dataset"], r["File_Name"])
         row["Split"] = (r.get("_split") or "") if r.get("Type") else ""
         row["PHash"] = r.get("_phash")
         row["Text_Script"] = text_script(r.get("Original_Text") or r.get("OCR_Text"))
@@ -163,7 +162,7 @@ def write_excel(cfg: dict, rows: list[dict], run_info: dict, path: Path) -> None
                 cell.data_type = "s"  # never let OCR text become a formula
             cell.alignment = wrap if c in WRAP_COLS else top
         fcell = ws.cell(row=ri, column=col_idx["File_Name"])
-        fcell.hyperlink = row["GitHub_URL"]
+        fcell.hyperlink = row["HF_URL"]
         fcell.style = "Hyperlink"
         fcell.alignment = top
     last = len(rows) + 1
@@ -298,6 +297,8 @@ def write_readme_md(cfg: dict, run_info: dict, rows: list[dict], path: Path) -> 
         L.append(f"| {name} | {desc} | {n:,} | {lab:,} | {langs} |")
     L.append("")
     L.append("## Repository structure\n")
+    repo_id, _ = hf_parts(cfg)
+    L.append(f"Images are on Hugging Face: [{repo_id}](https://huggingface.co/datasets/{repo_id}).\n")
     L.append("```\nimages/<Dataset>/   processed images, named <CODE>_00001.png\n"
              "memes_master.xlsx   master sheet\n"
              "memes_master.csv    master sheet in CSV format (UTF-8)\n"
@@ -329,71 +330,37 @@ def _code(src: str) -> dict:
 
 
 def write_notebook(cfg: dict, path: Path) -> None:
-    user, repo, branch = github_parts(cfg)
+    repo_id, branch = hf_parts(cfg)
     cells = [
         _md(f"""
-# Load the meme datasets (Colab / Kaggle)
+# Load the HAMLET memes
 
-Clones the **private** repo `{user}/{repo}` using a token stored in **Colab Secrets** or **Kaggle Secrets**
-(name: `GITHUB_TOKEN`, read-only access to the repo). The token is never printed or saved in the notebook.
-
-* Colab: key icon in the left bar -> *Add new secret* `GITHUB_TOKEN` -> enable *Notebook access*.
-* Kaggle: *Add-ons -> Secrets* -> add `GITHUB_TOKEN` and attach it; also switch **Internet on** in the settings panel.
+Downloads the private dataset `{repo_id}` from Hugging Face.
+On Kaggle, add a read token as `HF_TOKEN` under *Add-ons > Secrets* and turn Internet on.
 """),
         _code(f"""
-GITHUB_USER = "{user}"
-GITHUB_REPO = "{repo}"
-BRANCH      = "{branch}"
 import os
-# On Kaggle, /kaggle/working is saved as the notebook's output; clone into /kaggle/temp
-# instead so the private images are never stored with a notebook version.
-REPO_DIR = f"/kaggle/temp/{{GITHUB_REPO}}" if os.path.isdir("/kaggle") else GITHUB_REPO
-"""),
-        _code("""
-import os
+from huggingface_hub import snapshot_download
 
-def get_github_token():
-    # 1) Google Colab secrets
-    try:
-        from google.colab import userdata
-        tok = userdata.get("GITHUB_TOKEN")
-        if tok:
-            return tok
-    except Exception:
-        pass
-    # 2) Kaggle secrets
+HF_REPO = "{repo_id}"
+# /kaggle/temp isn't saved with the notebook, so the images stay private
+REPO_DIR = "/kaggle/temp/HAMLET" if os.path.isdir("/kaggle") else "HAMLET"
+
+def get_token():
     try:
         from kaggle_secrets import UserSecretsClient
-        tok = UserSecretsClient().get_secret("GITHUB_TOKEN")
-        if tok:
-            return tok
+        return UserSecretsClient().get_secret("HF_TOKEN")
     except Exception:
         pass
-    # 3) environment variable (local Jupyter)
-    tok = os.environ.get("GITHUB_TOKEN")
-    if tok:
-        return tok
-    raise RuntimeError("No GITHUB_TOKEN found in Colab/Kaggle secrets or environment.")
+    try:
+        from google.colab import userdata
+        return userdata.get("HF_TOKEN")
+    except Exception:
+        return os.environ.get("HF_TOKEN")
 
-token = get_github_token()
-print("Token loaded:", "yes" if token else "no")
-"""),
-        _code("""
-import subprocess
-
-if not os.path.isdir(REPO_DIR):
-    url = f"https://x-access-token:{token}@github.com/{GITHUB_USER}/{GITHUB_REPO}.git"
-    res = subprocess.run(["git", "clone", "--depth", "1", "--branch", BRANCH, url, REPO_DIR],
-                         capture_output=True, text=True)
-    if res.returncode != 0:
-        raise RuntimeError("git clone failed:\\n" + res.stderr.replace(token, "***"))
-    # remove the token from the saved remote URL
-    subprocess.run(["git", "-C", REPO_DIR, "remote", "set-url", "origin",
-                    f"https://github.com/{GITHUB_USER}/{GITHUB_REPO}.git"], check=True)
-    print("Cloned into", REPO_DIR)
-else:
-    print(REPO_DIR, "already exists - skipping clone")
-del token
+snapshot_download(HF_REPO, repo_type="dataset", revision="{branch}", local_dir=REPO_DIR,
+                  allow_patterns=["memes_master.csv", "images/**"], token=get_token())
+print("Downloaded to", REPO_DIR)
 """),
         _code("""
 import pandas as pd
@@ -403,7 +370,7 @@ df["path"] = [os.path.join(REPO_DIR, "images", d, f) for d, f in zip(df["Dataset
 print(df.shape)
 df.head()
 """),
-        _md("## Filtering examples"),
+        _md("## Examples"),
         _code("""
 print(df["Dataset"].value_counts(), "\\n")
 print(df.groupby("Dataset")["Type"].value_counts(dropna=False), "\\n")
@@ -417,7 +384,7 @@ clean_ocr   = df[~df["Low_Readability"].astype(bool)]
 mute_hate   = df[(df["Dataset"] == "MUTE") & (df["Binary_Label"] == 1)]
 print(len(mute), len(very_harm), len(offensive), len(clean_ocr), len(mute_hate))
 """),
-        _md("## Show 8 images"),
+        _md("## Sample images"),
         _code("""
 import matplotlib.pyplot as plt
 from PIL import Image
@@ -460,8 +427,10 @@ def write_gitignore(cfg: dict, path: Path) -> None:
         "# reports written by src/inspect_datasets.py",
         "inspect_report.txt", "config_suggested.yaml",
         "",
+        "# new images go to Hugging Face only",
+        "/images/",
+        "",
         "# original (raw) dataset folders - never commit them",
-        "# (anchored with a leading / so images/<Dataset>/ is NOT ignored)",
     ]
     for ds in cfg["datasets"]:
         top = Path(ds["path"]).parts[0]

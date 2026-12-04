@@ -111,7 +111,7 @@ def sharpen_comparison(cfg: dict, records: list[dict], engine, out_path: Path, p
     return results
 
 
-URL_RE = re.compile(r"^https://(github\.com/[^/\s]+/[^/\s]+/blob|raw\.githubusercontent\.com/[^/\s]+/[^/\s]+)/[^\s]+/images/[^/\s]+/[A-Z0-9]+_\d{5}\.(png|jpg)$")
+URL_RE = re.compile(r"^https://huggingface\.co/datasets/[^/\s]+/[^/\s]+/(blob|resolve)/[^/\s]+/images/[^/\s]+/[A-Z0-9]+_\d{5}\.(png|jpg)$")
 
 
 def _url_ok(u: str) -> bool:
@@ -179,7 +179,7 @@ def run_checks(cfg: dict, records: list[dict], run_info: dict, out_dir: Path) ->
             missing.append(fn)
         gh_exp, raw_exp = build_urls(cfg, dsn, fn)
         link = row[ci["File_Name"]].hyperlink.target if row[ci["File_Name"]].hyperlink else None
-        gh, raw = row[ci["GitHub_URL"]].value, row[ci["Raw_URL"]].value
+        gh, raw = row[ci["HF_URL"]].value, row[ci["Raw_URL"]].value
         if not (link == gh == gh_exp and raw == raw_exp and _url_ok(gh) and _url_ok(raw)):
             badlink.append(fn)
     lines.append(f"{'OK  ' if n == len(records) else 'FAIL'} Excel rows = {n} (records {len(records)})")
