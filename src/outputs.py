@@ -320,10 +320,6 @@ def write_readme_md(cfg: dict, run_info: dict, rows: list[dict], path: Path) -> 
 
 
 # --------------------------------------------------------------------------- notebook
-def _md(src: str) -> dict:
-    return {"cell_type": "markdown", "metadata": {}, "source": src.strip("\n").splitlines(keepends=True)}
-
-
 def _code(src: str) -> dict:
     return {"cell_type": "code", "metadata": {}, "execution_count": None, "outputs": [],
             "source": src.strip("\n").splitlines(keepends=True)}
@@ -332,59 +328,32 @@ def _code(src: str) -> dict:
 def write_notebook(cfg: dict, path: Path) -> None:
     repo_id, branch = hf_parts(cfg)
     cells = [
-        _md(f"""
-# Load the HAMLET memes
-
-Downloads the private dataset `{repo_id}` from Hugging Face.
-On Kaggle, add a read token as `HF_TOKEN` under *Add-ons > Secrets* and turn Internet on.
-"""),
         _code(f"""
 import os
+import pandas as pd
 from huggingface_hub import snapshot_download
+from kaggle_secrets import UserSecretsClient
 
-HF_REPO = "{repo_id}"
-# /kaggle/temp isn't saved with the notebook, so the images stay private
-REPO_DIR = "/kaggle/temp/HAMLET" if os.path.isdir("/kaggle") else "HAMLET"
-
-def get_token():
-    try:
-        from kaggle_secrets import UserSecretsClient
-        return UserSecretsClient().get_secret("HF_TOKEN")
-    except Exception:
-        pass
-    try:
-        from google.colab import userdata
-        return userdata.get("HF_TOKEN")
-    except Exception:
-        return os.environ.get("HF_TOKEN")
-
-snapshot_download(HF_REPO, repo_type="dataset", revision="{branch}", local_dir=REPO_DIR,
-                  allow_patterns=["memes_master.csv", "images/**"], token=get_token())
-print("Downloaded to", REPO_DIR)
+REPO_DIR = "/kaggle/temp/HAMLET"
+token = UserSecretsClient().get_secret("HF_TOKEN")
+snapshot_download("{repo_id}", repo_type="dataset", revision="{branch}", local_dir=REPO_DIR,
+                  allow_patterns=["memes_master.csv", "images/**"], token=token)
 """),
         _code("""
-import pandas as pd
-
 df = pd.read_csv(os.path.join(REPO_DIR, "memes_master.csv"), encoding="utf-8-sig")
 df["path"] = [os.path.join(REPO_DIR, "images", d, f) for d, f in zip(df["Dataset"], df["File_Name"])]
-print(df.shape)
 df.head()
 """),
-        _md("## Examples"),
         _code("""
 print(df["Dataset"].value_counts(), "\\n")
 print(df.groupby("Dataset")["Type"].value_counts(dropna=False), "\\n")
 print(df.groupby("Dataset")["Binary_Label"].value_counts(dropna=False))
 """),
         _code("""
-mute        = df[df["Dataset"] == "MUTE"]
-very_harm   = df[df["Type"] == "very harmful"]
-offensive   = df[df["Binary_Label"] == 1]
-clean_ocr   = df[~df["Low_Readability"].astype(bool)]
-mute_hate   = df[(df["Dataset"] == "MUTE") & (df["Binary_Label"] == 1)]
-print(len(mute), len(very_harm), len(offensive), len(clean_ocr), len(mute_hate))
+offensive = df[df["Binary_Label"] == 1]
+mute_hate = df[(df["Dataset"] == "MUTE") & (df["Binary_Label"] == 1)]
+len(offensive), len(mute_hate)
 """),
-        _md("## Sample images"),
         _code("""
 import matplotlib.pyplot as plt
 from PIL import Image
@@ -393,7 +362,7 @@ sample = df.sample(8, random_state=0)
 fig, axes = plt.subplots(2, 4, figsize=(14, 7.5))
 for ax, (_, row) in zip(axes.flat, sample.iterrows()):
     ax.imshow(Image.open(row["path"]))
-    ax.set_title(f"{row['File_Name']}\\n{row['Type'] if isinstance(row['Type'], str) else 'unlabelled'}", fontsize=10)
+    ax.set_title(row["File_Name"], fontsize=10)
     ax.axis("off")
 plt.tight_layout()
 plt.show()
