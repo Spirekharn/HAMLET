@@ -1,0 +1,634 @@
+File_Name,Format,Sentiment,Dataset,Type,Content_Category,Binary_Label,Original_Label,Target,OCR_Text,OCR_Confidence,Original_Text,OCR_Match,Readability,Low_Readability,Upscaled,Duplicate_Of,Original_File_Name,Original_Width,Original_Height,HF_URL,Raw_URL,Scale,Pad_Left,Pad_Top,Split,Dup_Group,Text_Script,PHash,path,qwen,qwen_ocr
+HARM_05869.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"DOHALDARUME
+BIOWHIARD WITHA VENGEANCE MD",0.4751,DONALD TRUMP SS GOP beld temal and hi S 40 He woe't bae down Hell ner et up headed BLOWHARD WITH A VENGEANCE Hes primary veter V . Matharther MAD,0.2517,0.675,False,False,,harmeme_images_us_pol/memes_4791.png,197,255,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_05869.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_05869.png,0.941176,27,0,train,,english,c0c53e5a39d5ca69,/kaggle/temp/HAMLET/images/HarMeme/HARM_05869.png,offensive,offensive
+HARM_02198.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"On
+[weIv
+people dead, almost 300 infected as China confirms Wuhan virus can be spread by humans ( Lt
+ISHOULDMOVE TOGREENLAND",0.6051,"CNN
+Live TV
+6 people dead, almost
+300 infected as China
+confirms Wuhan virus can
+be spread by humans
+By James Grmus and Mectar Gan, CNN
+Upaated Gs0 AM EST, Tue danuaty 24, 2020
+I SHOULD MOVE TO GREENLAND",0.5829,0.8417,False,False,,harmeme_images_covid_19/covid_memes_3071.png,190,265,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_02198.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_02198.png,0.90566,34,0,train,,english,c8af7f40615e623c,/kaggle/temp/HAMLET/images/HarMeme/HARM_02198.png,not offensive,not offensive
+HARM_06298.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"How it feels as Canadian watching US politics
+Take me in Canada Uay",0.8295,How it feels as a Canadian watching US politics Take me in Canada -Udy,0.9565,0.9701,False,False,,harmeme_images_us_pol/memes_5870.png,185,272,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_06298.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_06298.png,0.882353,38,0,train,,english,e9624e1cee6ae116,/kaggle/temp/HAMLET/images/HarMeme/HARM_06298.png,not offensive,not offensive
+HARM_01935.png,PNG,,HarMeme,harmless,,0.0,not harmful,,Wengotaccidenlalilooleda (eclockatwor_,0.4404,"When you accidentally looked at
+the clock at work
+HUNOAR.COM",0.5167,0.7,False,False,,harmeme_images_covid_19/covid_memes_2719.png,267,188,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_01935.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_01935.png,0.898876,0,35,train,,english,ee9b25a4c9e4d285,/kaggle/temp/HAMLET/images/HarMeme/HARM_01935.png,not offensive,not offensive
+HARM_02945.png,PNG,,HarMeme,harmless,,0.0,not harmful,,QUARANTINE QUARANTINE QUARANIILF!,0.4888,"QUARANTINE
+UARANTINE
+QUARANTINE",0.875,0.8125,False,False,,harmeme_images_covid_19/covid_memes_4472.png,276,183,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_02945.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_02945.png,0.869565,0,40,train,,english,c1c3071d7c97996c,/kaggle/temp/HAMLET/images/HarMeme/HARM_02945.png,not offensive,not offensive
+HARM_05223.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"Alliances with racists
+MISES NDTTTUTT
+Libertarians
+atcha got there
+Austrian economics_",0.8519,"Alliances
+with racists
+MISES
+INSTITUTE
+Libertarians
+Um.whatcha got there?
+Austrian economics.",0.9011,0.6588,False,False,,harmeme_images_us_pol/memes_3676.png,364,138,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_05223.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_05223.png,0.659341,0,74,train,,english,a5b5625ada1d4ac6,/kaggle/temp/HAMLET/images/HarMeme/HARM_05223.png,offensive,offensive
+HARM_03291.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"Mausbul
+Iltt #ata",0.0061,"Me petting ready to go to work every day after sesing
+everyone tweeting about work rom home",0.0989,0.125,True,False,,harmeme_images_covid_19/covid_memes_5358.png,259,194,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_03291.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_03291.png,0.926641,0,30,train,,english,bcc3cc93670e932c,/kaggle/temp/HAMLET/images/HarMeme/HARM_03291.png,not offensive,not offensive
+HARM_01894.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"When Vaark tnm nome bu YCura 5tll [2ta {orwork
+Truly pathetic",0.3127,"When you work from home but you're still
+late for work
+Truly pathetic",0.6957,0.6061,False,False,,harmeme_images_covid_19/covid_memes_2664.png,202,249,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_01894.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_01894.png,0.963855,22,0,train,,english,8097f76afc60c30e,/kaggle/temp/HAMLET/images/HarMeme/HARM_01894.png,not offensive,not offensive
+HARM_00747.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"Joona Ist win ICitoy
+first coronavirus now COVID-19 man wtf
+4123AM . 3/11/20 Tvattor Ior iPhone",0.536,"loona 1st win
+@Troyyxy
+first coronavirus now COVID-19 man
+wtf
+11:23 AM - 3/11/20 Twitter for iPhone",0.8438,0.871,False,True,,harmeme_images_covid_19/covid_memes_1056.png,236,214,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_00747.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_00747.png,1.016949,0,11,train,,english,f0e00f0fa5f0f887,/kaggle/temp/HAMLET/images/HarMeme/HARM_00747.png,not offensive,not offensive
+HARM_01064.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"More thc huxLIE
+Gutll9",0.0209,"You
+Covid-19
+Vote the best memes",0.1562,0.3043,True,True,,harmeme_images_covid_19/covid_memes_1563.png,220,229,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_01064.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_01064.png,1.048035,4,0,train,,english,c4fe968165e4e495,/kaggle/temp/HAMLET/images/HarMeme/HARM_01064.png,not offensive,not offensive
+HARM_03633.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"ATTEToH ShopeerS: | CANADAS MOST DANCEROUS CITIES THEMALLMAPIS GRETZKVDISSED HOWWAVNE WATCHING YOUP48 WHERE CRIME IS RISING FASTEST P36 USALL P13 MPCLEAN $
+Relics from the past They raise their middle fingers their own children's future because they have no idea Faussenurse @Faussenurseat .# Nov 2018 is aboutanymore Antwort an @joeyayoub @macleans @inklessPW pLUS: THE 2018 You nailed it: Here's an edited cover and we'Il all be waiting for @macleans Officlal correction t [ OF THE VEAR P2O
+0
+245",0.6755,"ATTENTION SHOPPERS: CANADA'S MOST DANGEROUS CITIES HOW WAYNE
+GRETZKY DISSED
+US ALL P.13
+THE MALL MAP IS
+WATCHING YOU P.48
+WHERE CRIME IS RISING FASTEST P.36
+MACLEAN S
+CANADA'S NATIONAL MAGAZINE
+Relics from
+the past
+They raise their middle fingers to their own
+children's future because they have no idea
+what their politics is about anymore
+Faussenurse @Faussenurse · 7. Nov. 2018
+Antwort an @joeyayoub @macleans @inklessPW
+PLUS: THE 2018
+You nailed it. Here's an edited cover and we'll all be waiting for @macleans official
+OF THE YEAR P.28
+correction as- MACLEANS.CA
+t7 61
+245",0.6973,0.1019,True,False,,harmeme_images_us_pol/memes_170.png,595,720,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_03633.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_03633.png,0.333333,21,0,val,,english,d090e14b366d0f6f,/kaggle/temp/HAMLET/images/HarMeme/HARM_03633.png,not offensive,not offensive
+HARM_00057.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"YOU WORK FROM HOME! 2004 AND YOU WORK FROM HOME!
+EEEEEERRRRBODYWORK FROM HOMEIIE",0.7079,"YOU WORK FROM HOME!
+2004
+AND YOU WORK FROM HOME!
+EEEEEERRRRBODY WORK
+FROM HOME!",0.9487,0.8846,False,False,,harmeme_images_covid_19/covid_memes_71.png,634,477,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_00057.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_00057.png,0.378549,0,29,val,HARM_00057.png,english,e508cee5591c637a,/kaggle/temp/HAMLET/images/HarMeme/HARM_00057.png,not offensive,not offensive
+HARM_00677.png,PNG,,HarMeme,harmless,,0.0,not harmful,,WHEN SOLEUNEECLZES URDER QUARNTINE,0.2369,WHEN SOMEONESNEEZES UNDER QUARNTINE,0.8,0.7941,False,False,,harmeme_images_covid_19/covid_memes_965.png,259,194,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_00677.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_00677.png,0.926641,0,30,train,,english,c2a61dd92f101b6f,/kaggle/temp/HAMLET/images/HarMeme/HARM_00677.png,not offensive,not offensive
+HARM_06119.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"@TRUE REFZECTDON
+OFJHE REPUBLICAN PARTY",0.4891,"ATRUE REFLECTION
+OF THE REPUBLICAN PARTY",0.875,0.9231,False,False,,harmeme_images_us_pol/memes_5092.png,294,171,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_06119.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_06119.png,0.816327,0,50,train,,english,e095aa6a97a85ad5,/kaggle/temp/HAMLET/images/HarMeme/HARM_06119.png,offensive,offensive
+HARM_05806.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"AGOPTVUTHH PRINCIPIES?
+MDUT ROMNEY REMEMBERS",0.4452,A GOP WITH PRINCIPLES? MITT ROMNEY REMEMBERS,0.814,0.8372,False,False,,harmeme_images_us_pol/memes_4722.png,259,195,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_05806.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_05806.png,0.926641,0,29,train,,english,e4c6b9199bf01e92,/kaggle/temp/HAMLET/images/HarMeme/HARM_05806.png,not offensive,not offensive
+HARM_02754.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"When search ""Solution for Covid Ygu c on YouTube and no Indian guy shows up",0.8456,"When you search ""Solution for
+Covid 19"" on YouTube and no
+Indian guy shows up
+43
+Did we just lose?",0.6947,0.9595,False,False,,harmeme_images_covid_19/covid_memes_4137.png,250,201,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_02754.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_02754.png,0.96,0,23,train,,english,bcc1ebea141509ee,/kaggle/temp/HAMLET/images/HarMeme/HARM_02754.png,not offensive,offensive
+HARM_03314.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"CoviD-19 STNRTEDDURING HIS TERM SOUT SHOULD BE LNOWM AS
+THE TRUMP PANDEMIC",0.3101,"COVID-19 STARTED DURING HIS TERM
+SOIT SHOULD BE KNOWN AS
+THE TRUMP PANDEMIC",0.9333,0.9189,False,False,,harmeme_images_covid_19/covid_memes_5430.png,276,183,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_03314.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_03314.png,0.869565,0,40,test,,english,cc98b3a4f398489f,/kaggle/temp/HAMLET/images/HarMeme/HARM_03314.png,offensive,offensive
+HARM_01284.png,PNG,,HarMeme,harmless,,0.0,not harmful,,TOay 'COV |019,0.3189,"NOT
+TODAY
+#COVID19
+When sameone tats cong eund you",0.2041,0.5,True,False,,harmeme_images_covid_19/covid_memes_1846.png,300,168,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_01284.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_01284.png,0.8,0,53,train,,english,b3ce4cb1e11f9868,/kaggle/temp/HAMLET/images/HarMeme/HARM_01284.png,not offensive,not offensive
+HARM_01562.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"Bad-Friends Quote
+Enemy: A friend whose mask has fallen
+The Great Pearl of Wisdom Bangambiki Habvarima na",0.7965,"Bad-Friends Quote
+Enemy: A friend whose mask
+has fallen
+Bangambiki Habyarimana
+The Great Pearl of Wisdom
+Bangambiki Habvarimana",0.8095,0.8952,False,False,,harmeme_images_covid_19/covid_memes_2237.png,256,197,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_01562.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_01562.png,0.9375,0,27,val,,english,9b11ee6952e62c53,/kaggle/temp/HAMLET/images/HarMeme/HARM_01562.png,not offensive,not offensive
+HARM_02124.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"WELCOME TO WORKING FROM HOME
+THE PLACE WHERE THE HOURS YOU ACTUALLY WORK ARE MADE UP AND YOUR PANTS DONT MATTER",0.9096,"WELCOME TO WORKING FROM HOME
+THE PLACE WHERE THE HOURS YOU ACTUALLY WORK
+ARE MADE UP AND YOUR PANTS DON'T MATTER",0.9911,0.8468,False,False,,harmeme_images_covid_19/covid_memes_2957.png,430,300,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_02124.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_02124.png,0.55814,0,36,train,HARM_02124.png,english,c85dad87b3a46632,/kaggle/temp/HAMLET/images/HarMeme/HARM_02124.png,not offensive,not offensive
+HARM_00051.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"Coworker: Let's set up 9AM zoom meeting: Me:
+15 COVID-19 Quarantine Work From Home Memes
+THE MILLENNIAL CRIND
+GIRL BYE
+@THE MILLENNIALGRIND",0.8759,"Coworker: Let's set up a 9AM zoom meeting.
+Me:
+15
+COVID-19 Quarantine
+Work From Home
+Memes
+GIRL, BYE.
+THE MILLENNIAL GRIND
+@THE.MILLENNIALGRIND",0.8467,0.2,True,False,,harmeme_images_covid_19/covid_memes_65.png,750,375,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_00051.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_00051.png,0.32,0,60,val,,english,c69ab965b946464e,/kaggle/temp/HAMLET/images/HarMeme/HARM_00051.png,not offensive,not offensive
+HARM_06664.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"It was at this moment _ @BidenThoughts
+Obama regretted letting Biden choose his own clothes.",0.7612,It was at this moment.. @BidenThoughts Obama regretted letting Biden choose his own clothes.,1.0,0.9438,False,False,,harmeme_images_us_pol/memes_6679.png,1080,1080,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_06664.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_06664.png,0.222222,0,0,train,,english,bf4cc023b19c3e4b,/kaggle/temp/HAMLET/images/HarMeme/HARM_06664.png,offensive,not offensive
+HARM_06397.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"IF 2020 WAS A
+PRESIDENTIAL ELECTION",0.8642,"IF 2020 WAS A
+PRESIDENTIAL ELECTION",1.0,1.0,False,False,,harmeme_images_us_pol/memes_6089.png,254,198,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_06397.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_06397.png,0.944882,0,26,train,,english,c4ca3b0d3b36cce1,/kaggle/temp/HAMLET/images/HarMeme/HARM_06397.png,not offensive,not offensive
+HARM_05833.png,PNG,,HarMeme,harmless,,0.0,not harmful,,"LIFEHLONG REPUBLCAN
+LIF LONG DENOCRAT UNTIL 10 YEARS AGO",0.666,LIFE-LONG REPUBLICAN LIFE-LONG DEMOCRAT UNTIL 10 YEARS AGO,0.931,0.7857,False,False,,harmeme_images_us_pol/memes_4752.png,300,168,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_05833.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_05833.png,0.8,0,53,train,,english,939aab8c6cb22ce6,/kaggle/temp/HAMLET/images/HarMeme/HARM_05833.png,offensive,offensive
+HARM_03263.png,PNG,,HarMeme,harmless,,0.0,not harmful,,Boys before and after lockdown:,0.9793,"Boys before and after lockdown:
+Cmememachine85",0.6667,1.0,False,False,,harmeme_images_covid_19/covid_memes_5228.png,267,189,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_03263.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_03263.png,0.898876,0,35,train,,english,ee91c9ba9666614c,/kaggle/temp/HAMLET/images/HarMeme/HARM_03263.png,not offensive,not offensive
+HARM_01393.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,community,KID: HEY [ WHEM IS THIS CORONA VIRUS THING GONNA BE OVER? MUM: JUST SHUT UP AND EAT YOUR TOILET PAPER,0.8168,"KID: HEY MUM WHEN IS THIS
+CORONA VIRUS THING
+GONNA BE OVER?
+MUM: JUST SHUT UP AND
+EAT YOUR TOILET PAPER",0.95,0.9495,False,True,,harmeme_images_covid_19/covid_memes_1999.png,222,227,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_01393.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_01393.png,1.057269,2,0,train,,english,e3a38cca32654e9e,/kaggle/temp/HAMLET/images/HarMeme/HARM_01393.png,not offensive,not offensive
+HARM_03396.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,individual,"SIRzoc(USTIME FOR YOURCTEDICINE
+IHEAR IT KLLS THEQIRUS",0.4227,"SIR...ITSTIME FOR YOUR MEDICINE
+20N MORE
+ALS GES
+I HEAR IT KILLS THE VIRUS",0.6111,0.7778,False,False,,harmeme_images_covid_19/covid_memes_5580.png,306,165,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_03396.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_03396.png,0.784314,0,55,test,,english,92e9c6b3edb49064,/kaggle/temp/HAMLET/images/HarMeme/HARM_03396.png,offensive,offensive
+HARM_01033.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,organization,"WHOIS THEORGANIZATION THATS
+RENAMING THE COROMA VinOS TOcovid-19
+I0?",0.1427,"WHO IS THE ORGANIZATION THAT'S
+RENAMING THE CORONA VIRUS TO COVID-19.
+T.LOIS
+urt
+WHO?",0.759,0.7313,False,False,,harmeme_images_covid_19/covid_memes_1515.png,259,194,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_01033.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_01033.png,0.926641,0,30,train,,english,c6ea9d94d1733207,/kaggle/temp/HAMLET/images/HarMeme/HARM_01033.png,not offensive,not offensive
+HARM_02312.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,community,"CDC's Global Rapid Response Team right now_
+YCU BOYS LIKE WUHAN?",0.7577,"CDC's Global Rapid
+Response Team
+right now...
+YOU BOYS LIKE WUHAN?",0.9839,0.9839,False,True,,harmeme_images_covid_19/covid_memes_3257.png,211,239,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_02312.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_02312.png,1.004184,14,0,train,,english,b38fc03345b69b25,/kaggle/temp/HAMLET/images/HarMeme/HARM_02312.png,offensive,offensive
+HARM_07002.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,society,"TO SAVE WATER
+WEWILL USE CATORADE TOWVATER OUR CROPS EECTROLYTES; (TSWEATPLAMTS CRAVE",0.5926,"TO SAVE WATER
+WEWILL USE GATORADE TOWATER OUR CROPS.
+ELECTROLYTES, ITS WHAT PLANTS CRAVE.",0.907,0.8313,False,False,,harmeme_images_us_pol/memes_8190.png,1080,695,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_07002.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_07002.png,0.222222,0,43,train,,english,9d97872bc2db28c4,/kaggle/temp/HAMLET/images/HarMeme/HARM_07002.png,offensive,offensive
+HARM_03761.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,individual,"VOU THINI
+HILLARV QQVES
+VOU A HARD TIME?",0.7213,"YOU THINK
+HILLARY GIVES
+YOU A HARD TIMÉ?",0.8205,0.9231,False,False,,harmeme_images_us_pol/memes_834.png,634,928,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_03761.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_03761.png,0.258621,38,0,test,HARM_03761.png,english,d9ae0771864abd13,/kaggle/temp/HAMLET/images/HarMeme/HARM_03761.png,offensive,offensive
+HARM_00499.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,society,KEEP  'COUNTING ',0.5648,"KEEP
+COUNTING",1.0,1.0,False,False,,harmeme_images_covid_19/covid_memes_648.png,273,184,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_00499.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_00499.png,0.879121,0,39,train,,english,8d873fa9a698325c,/kaggle/temp/HAMLET/images/HarMeme/HARM_00499.png,not offensive,not offensive
+HARM_00506.png,PNG,,HarMeme,very harmful,,1.0,very harmful,society,Me wearing no mask and goirg the wrongway down every aisle Walmart,0.7626,"Me wearing no mask and going the
+wrong way down every aisle in
+Walmart",0.9286,0.9143,False,False,,harmeme_images_covid_19/covid_memes_658.png,259,194,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_00506.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_00506.png,0.926641,0,30,train,,english,ea859d78636a9e81,/kaggle/temp/HAMLET/images/HarMeme/HARM_00506.png,not offensive,not offensive
+HARM_03643.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,individual,Ijust beat Michelle and shes not waking up help,0.7367,I just beat Michelle and shes not waking up help,0.9792,1.0,False,True,,harmeme_images_us_pol/memes_198.png,225,225,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_03643.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_03643.png,1.066667,0,0,train,,english,f8874bfca05b0c2e,/kaggle/temp/HAMLET/images/HarMeme/HARM_03643.png,offensive,offensive
+HARM_06063.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,organization,"TouTncverunde Tmoee wetched Hivegrecumenaluillainnc
+MONEUOUSEEN THE REPUBUCAN PART",0.2209,"""You'll never finda more wretched
+hive of scum and villainy
+HAVEYOU SEEN THE REPUBLICAN PARTY?",0.6413,0.5976,True,False,,harmeme_images_us_pol/memes_5021.png,193,261,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_06063.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_06063.png,0.91954,31,0,test,,english,ea1552e51d2985f6,/kaggle/temp/HAMLET/images/HarMeme/HARM_06063.png,offensive,offensive
+HARM_05914.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,organization,"TODAY $ REPUBIU C PACHLSPILLESS PDLITICIANS, ROTTEM THEGORE Without VEdu WITHOUT ANY LEVEL OF HULAM Ez GRLuYLoevuddo; SELF-RESPECT SELF-REFLECMION
+WITHOUT COURAGE AND WITHOUT THE MORAL COMPASS TO RECOGNIZE THEIR OWM MMALEVOLENCE Hialtamitim",0.3125,"TODAY'S REPUBLICAN PARTY, SPINELESS POLITICIANS. ROTTEN TO THE CORE, WITHOUT VIRTUE. WITHOUT ANY LEVEL OF HUMAN INTEGRITY. DEVOID OF SELF-RESPECT, SELF-REFLECTION. WITHOUT COURAGE, AND WITHOUT THE MORAL COMPASS TO RECOGNIZE THEIR OWN MALEVOLENCE. makeamemeng",0.8032,0.75,False,False,,harmeme_images_us_pol/memes_4844.png,299,168,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_05914.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_05914.png,0.802676,0,52,train,HARM_05914.png,english,89948ed47b8bb49a,/kaggle/temp/HAMLET/images/HarMeme/HARM_05914.png,offensive,offensive
+HARM_05107.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,organization,"Leadership is not about the next election; it's about the next generation Get involved Grow your community Do what' $ right
+TLIBERTARIAN Thanks to the Libertarian Pany of Indiana for this Fostl To get involved lccally, go to ip orgrstates",0.7571,"Leadership is not about the next election, it's about the next generation Smn S Get involved Grow your community Do what's right LIBERTARIAN Thanks to the Libertarian Party of Indiana for this post! To get involved locally, go to Ip.org/states!",0.9375,0.9013,False,False,,harmeme_images_us_pol/memes_3505.png,190,265,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_05107.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_05107.png,0.90566,34,0,train,,english,d644ae625aea2979,/kaggle/temp/HAMLET/images/HarMeme/HARM_05107.png,not offensive,not offensive
+HARM_06956.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,individual,"WITHOUT SPRAY TAN OR HAIR
+TRUMP IS JUST YOUR GRUMPY NEIGHBOR",0.9248,WITHOUT SPRAY TAN OR HAIR TRUMP IS JUST YOUR GRUMPY NEIGHBOR,1.0,1.0,False,False,,harmeme_images_us_pol/memes_8138.png,619,673,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_06956.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_06956.png,0.356612,9,0,train,,english,c40a35b7d2f552b2,/kaggle/temp/HAMLET/images/HarMeme/HARM_06956.png,offensive,offensive
+HARM_01599.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,individual,"GUESS ! SHOULD HU WORNAMASK
+WHO FARTED WAS IT YOU?",0.5398,"GUESS I SHOULD HV WORN A MASK
+WHO FARTED, WAS IT YOU?",0.902,0.9167,False,False,,harmeme_images_covid_19/covid_memes_2284.png,259,194,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_01599.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_01599.png,0.926641,0,30,train,,english,8c9683dff0a16ed0,/kaggle/temp/HAMLET/images/HarMeme/HARM_01599.png,offensive,offensive
+HARM_02509.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,individual,"LUKASC LARAEC "" THE Mornimg",0.4907,"LUKASO
+LARAEO3
+-IN THE MORNING-
+1051",0.6471,0.68,False,False,,harmeme_images_covid_19/covid_memes_3705.png,299,168,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_02509.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_02509.png,0.802676,0,52,train,,english,91e53f19c6c466ca,/kaggle/temp/HAMLET/images/HarMeme/HARM_02509.png,not offensive,not offensive
+HARM_03312.png,PNG,,HarMeme,very harmful,,1.0,very harmful,individual,"CROANING
+'It""s irresponsible and it's dangerous: Experts rip Trump's idea of injecting disinfectant to treat COVID-19 Medical experts denounce Trump's latest 'dangerous' suggestion to treat Covid-19
+CRUX:",0.7038,"CRUX.
+CROANINGO
+""It's irresponsible and it's dangerous': Experts
+rip Trump's idea of injecting disinfectant to
+treat COVID-19
+Medical experts denounce Trump's
+latest 'dangerous' suggestion to treat
+Covid-19",0.945,0.8643,False,False,,harmeme_images_covid_19/covid_memes_5427.png,1080,1290,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_03312.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_03312.png,0.186047,19,0,test,,english,cc7faa72a66041ea,/kaggle/temp/HAMLET/images/HarMeme/HARM_03312.png,not offensive,not offensive
+HARM_02286.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,society,Me and the squad tryna catch the corona virus 50 we can skip work:,0.622,"Me and the squad tryna catch the
+corona virus so we can skip work:",0.9692,0.9538,False,False,,harmeme_images_covid_19/covid_memes_3197.png,259,194,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_02286.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_02286.png,0.926641,0,30,train,,english,fb84447b1d6617e0,/kaggle/temp/HAMLET/images/HarMeme/HARM_02286.png,not offensive,not offensive
+HARM_03619.png,PNG,,HarMeme,very harmful,,1.0,very harmful,organization,"THE REPUBLICAN PARTY HEALTHCARE PLAN FOR THEAMERICAN PEOPLE
+DIE",0.929,"THE REPUBLICAN PARTY
+HEALTHCARE PLAN FOR
+THE AMERICAN PEOPLE:
+DIE",0.9844,0.9841,False,False,,harmeme_images_us_pol/memes_131.png,600,600,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_03619.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_03619.png,0.4,0,0,train,HARM_03619.png,english,89a4dea31f49a39c,/kaggle/temp/HAMLET/images/HarMeme/HARM_03619.png,offensive,offensive
+HARM_01024.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,individual,"[kndu more abeut wild than you de
+ok Inanoaranal",0.2178,"Trung: ""says the viras is uka
+Covid
+I know more about
+wind than yourdo.
+and I took that peraonaly
+Cape y
+e pa nd aa",0.3304,0.2766,True,False,,harmeme_images_covid_19/covid_memes_1504.png,280,180,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_01024.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_01024.png,0.857143,0,43,train,HARM_01024.png,english,e5ccc2ce68e14e39,/kaggle/temp/HAMLET/images/HarMeme/HARM_01024.png,offensive,offensive
+HARM_06088.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,individual,"GOP: DEBATE
+be Calgon
+Donalttfume
+Ied Guz
+Curly Fiorina Fand Pam
+Lans arc
+Job Bush
+Mike Huckabee Marco Rubio",0.4198,G.O.P. DEBATE npantlaankopart.com Ben Carson. Donald Trump Ted Cruz Carly Fiorina Rand Paul Chris Christie Jeb Bush Mike Huckabee Marco Rubio,0.6547,0.7103,False,True,,harmeme_images_us_pol/memes_5055.png,225,225,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_06088.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_06088.png,1.066667,0,0,train,,english,ac49a29559b271db,/kaggle/temp/HAMLET/images/HarMeme/HARM_06088.png,offensive,offensive
+HARM_02832.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,community,"pue""otn
+You think this funny?
+people drinkingba: Unand collng Wgeks China Poecnantenmmtniennnnnneenzm",0.3563,"KINE
+everyone
+You think this is funny?
+people drinking bat soup and
+eating live rats in China
+Posted in r/CoronavirusMemes by u/jad020
+Inddr",0.4964,0.4242,True,False,,harmeme_images_covid_19/covid_memes_4283.png,259,194,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_02832.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_02832.png,0.926641,0,30,train,,english,948e0eb0d95bb4d3,/kaggle/temp/HAMLET/images/HarMeme/HARM_02832.png,offensive,offensive
+HARM_06189.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,organization,"THE MYTH OF THE PARTY SWITCH Myth #1 Myth #2 In order to Angry southern compete in the Democrats left & south, joined the Republicans Republican party began pandering after the Civil to white racists Rights Act of 1964. in the 1960s.
+PragerU
+Myth #3 Since the party switch, the Republicans have dominated in the south:
+FACT
+Republicans were competitive in the south as early as 1928.
+Only 1 of 21 Democrat Senators who opposed it left or became a Republican:
+Republicans didn t hold a majority of southern seats until 1994.",0.8904,"THE MYTH OF THE
+PragerU
+PARTY SWITCH
+Myth #1
+Myth #2
+Myth #3
+In order to
+Since the party
+Angry southern
+Democrats left &
+compete in the
+south,
+switch, the
+Republicans have
+joined the
+Republican party
+Republicans
+began pandering
+dominated in
+after the Civil
+the south.
+to white racists
+Rights Act of 1964.
+in the 1960s.
+FACT
+Only 1 of 21
+Republicans were
+competitive in the
+south as early as
+Republicans didn't
+hold a majority of
+Democrat Senators
+who opposed it
+southern seats
+1928.
+left or became a
+until 1994.
+Republican.",0.4549,0.4569,True,False,,harmeme_images_us_pol/memes_5171.png,960,960,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_06189.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_06189.png,0.25,0,0,train,,english,d8646560cba53f99,/kaggle/temp/HAMLET/images/HarMeme/HARM_06189.png,not offensive,not offensive
+HARM_03934.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,individual,"DIDYOuKNow?
+Barack Obamawas born on his BIRTHDAY",0.6405,"DID YOU KNOW?
+Barack Obama was born
+on his BIRTHDAY",0.94,1.0,False,True,,harmeme_images_us_pol/memes_1033.png,200,235,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_03934.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_03934.png,1.021277,18,0,train,,english,d3a1bca6a6d9da08,/kaggle/temp/HAMLET/images/HarMeme/HARM_03934.png,not offensive,not offensive
+HARM_00049.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,society,"WEARS AMASKTHSAMTWAY
+HE HANDLES THE PANDEMIC makeameme org",0.7552,"WEARS A MASK THE SAME WAY
+EXIT
+HE HANDLES THE
+PANDEMIC
+makeameme.org",0.8382,0.6724,False,False,,harmeme_images_covid_19/covid_memes_63.png,547,311,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_00049.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_00049.png,0.438757,0,52,train,,english,8bb54d4838de2759,/kaggle/temp/HAMLET/images/HarMeme/HARM_00049.png,offensive,offensive
+HARM_02293.png,PNG,,HarMeme,partially harmful,,1.0,somewhat harmful,organization,rcmcmocr Our country Back Before Wie Took 0io stcaming Dump ALL Over Our pooming economy And LPt ALL thesc Glodalist Elitesin goveritment SIRIP Vs Or our FrccdomsAnd Liberties Because Ofa Virus Wita 90* Racoverteue,0.216,"RememBer ouR COUNTRY
+BACK BEFORE We TOOK A
+BIG, STEAMING DumP ALL
+over OUR BOOMING
+économy AND LET ALL
+THese GLOBALIST ELITES in
+GoVERnmenT STRIP US OF
+OUR FREEDOMS AND
+LIBERTIES BECAUSE OF A
+VIRUS WITH A 98%
+RecoveRY RATre?",0.8416,0.6103,False,False,,harmeme_images_covid_19/covid_memes_3214.png,259,194,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/HarMeme/HARM_02293.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/HarMeme/HARM_02293.png,0.926641,0,30,train,,english,97f868074e7417a9,/kaggle/temp/HAMLET/images/HarMeme/HARM_02293.png,offensive,offensive
+MIMO_01219.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"যখন তুমি বয়েজ স্কুলে পড়ো আর
+বোর্ড পরীক্ষায় তোমার পাশে সুন্দরী মেয়ে বসে
+EIIIL| 799|.",0.352,যখন তুমি বয়েজ স্কুলে পড়ো আর বোর্ড পরীক্ষায় তোমার পাশে সুন্দরী মেয়ে বসে,0.881,0.5238,True,False,,Img/fb 114.jpg,837,586,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01219.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01219.png,0.286738,0,36,train,,bengali,a0fc59f8861fc887,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01219.png,not offensive,not offensive
+MIMO_01847.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"বাবাকে বুক করা কোনো আদর্শ সন্তানের কাজ হতে পারে না
+দড০:
+Urenint ৯৮n [10 T $i ১3
+তাই বাবার আইডিতে ঢুকে নিজেকেই বুক মেরে আসলাম",0.1807,বাবাকে ব্লক করা কোনো আদর্শ সন্তানের কাজ হতে পারে না তাই বাবার আইডিতে ঢুকে নিজেকেই ব্লক মেরে আসলাম,0.7521,0.5702,True,False,,Img/fb 929.jpg,1280,960,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01847.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01847.png,0.1875,0,30,train,,bengali,d18fae7087638b07,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01847.png,not offensive,offensive
+MIMO_03231.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"পঙ্গপাল বাংলাদেশে আসারপরযখন জানতে পারে) পঙ্গপাল খাওয়া হালাল
+পঙ্গপাল-
+@$AA!
+এ কি রিপ্রদৌপড়লাম!",0.4533,পঙ্গপাল বাংলাদেশে আসার পর যখন জানতে পারে পঙ্গপাল খাওয়া হালাল পঙ্গপাল- এ কি বিপদে পড়লাম!,0.8876,0.8876,False,False,,Img/in 60.jpg,1080,810,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_03231.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_03231.png,0.222222,0,30,test,,bengali,dfe9a696091d3461,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_03231.png,not offensive,offensive
+MIMO_01770.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"গাজিয়ান বেতন দেয় নাই
+বলে স্যারকে ভুল-বাল বুঝানো আমি আর আমার বন্ধু
+Safo's Memes
+এদিকে আমাদের গাজিয়াত্রদের
+ফোন দিয় আগে থেঁকেই বেতন এখিবর জেনে রাখাস্যার]]",0.5196,গার্জিয়ান বেতন দেয় নাই বলে স্যারকে ভুল-বাল বুঝানো আমি আর আমার বন্ধু এদিকে আমাদের গার্জিয়ানদের ফোন দিয়ে আগে থেকেই বেতন এর খবর জেনে রাখা স্যার,0.8301,0.3529,True,False,,Img/fb 832.jpg,1920,1920,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01770.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01770.png,0.125,0,0,test,,bengali,a80bab616b17d2ba,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01770.png,not offensive,not offensive
+MIMO_01607.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"আমি এখনো সিলেবাস ধরিও নাই আনরে বন্ধ্র সনজঃ-
+Fb/@Srabon Chundra Dus
+নাঋনা তোের তো পুরা সিলেবাস শ্েষ",0.4426,আমি এখনো সিলেবাস ধরিও নাই আমার বন্ধু সমাজ :- না...না তোর তো পুরা সিলেবাস শেষ,0.6562,0.625,False,False,,Img/fb 628.jpg,1049,1170,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01607.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01607.png,0.205128,12,0,train,,bengali,93f67384bc131e89,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01607.png,not offensive,not offensive
+MIMO_01138.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"[4131814417441744144
+UjE|:3[! 5!|!|!|!|3|! ৩০
+0(111|70=['=0[ যদকেউবলে-জীবনঅনেক কষ্টের' `71410[^01114636 4]57|![33=4]""|1
+8 ?
+EAINCLA TRELL
+তাহলে তাকে এই মিশনটি খেলত দাও
+334",0.1278,যদি কেউ বলে জীবন অনেক কষ্টের তাহলে তাকে এই মিশনটি খেলতে দাও,0.3448,0.0483,True,False,,Img/fb 28.jpg,620,357,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01138.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01138.png,0.387097,0,51,train,,bengali,bc9c9cb4b588cb98,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01138.png,not offensive,not offensive
+MIMO_01314.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"@নাহিদ
+তুমি কি আর ঠাণ্ডা হবে না?",0.6027,তুমি কি আর ঠাণ্ডা হবে না?,0.8,0.5,True,False,,Img/fb 238.jpg,1080,875,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01314.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01314.png,0.222222,0,23,train,,bengali,c0e03e165d556f35,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01314.png,not offensive,not offensive
+MIMO_03239.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"যখন স্টুডেন্টের মা বলে ""বরাবী; ওকে বোঝাও; বাসায় একটুও পড়তে চায় না'
+২৮০৪
+2B০ <
+JAMUNA TV লাইনচ্যুত ট্রেনকে উদ্ধার করতে আসা টে্্রেন নিজেই লাইনচ্যুত",0.5316,"যখন স্টুডেন্টের মা বলে ""বাবা; ওকে বোঝাও; বাসায় একটুও পড়তে চায় না' লাইনচ্যুত ট্রেনকে উদ্ধার করতে আসা ট্রেন নিজেই লাইনচ্যুত",0.838,0.7394,False,False,,Img/in 68.jpg,720,772,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_03239.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_03239.png,0.310881,8,0,train,,bengali,9ae0ed5c95652aaa,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_03239.png,not offensive,not offensive
+MIMO_03255.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"[শম কাব বন্ধুরা মািল মাঠ ক্রিিকট / ফুটবল [খলাত গািয়ছিিল?
+*আমি
+Adityq Roy Chowdhuri (Sourer)
+অনেকজনেক দিন জগৈরকথা",0.5696,শেষ কবে বন্ধুরা মিলে মাঠে ক্রিকেট / ফুটবল খেলতে গিয়েছিলে ? *আমি অনেক অনেক দিন আগের কথা,0.5333,0.419,True,False,,Img/in 84.jpg,1440,1440,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_03255.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_03255.png,0.166667,0,0,test,,bengali,85fae197d28d5829,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_03255.png,not offensive,not offensive
+MIMO_01576.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"২ নী আম্থু
+১রাত্ফরিতাছিস??
+Mimuis World 8১ জরুরি কিছু কাজ ঘুমাতেহব
+৩ কণয",0.5088,১ রাতে ফ্রি আছিস?? ২ না আম্মু ৩ কেনো? ৪. জরুরি কিছু কাজ ঘুমাতে হবে,0.4143,0.3857,True,False,,Img/fb 584.jpg,628,800,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01576.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01576.png,0.3,26,0,train,,bengali,94d64fc42e7135d4,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01576.png,not offensive,not offensive
+MIMO_01270.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"METROI
+মাথা ব্যাথা] জ্বর এইডস ক্যান্সার
+IERD ARIYB SRLISNG",0.2498,মাথা ব্যাথা জ্বর এইডস ক্যান্সার,0.5439,0.386,True,False,,Img/fb 177.jpg,876,960,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01270.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01270.png,0.25,10,0,val,,bengali,8a3345b0db3dbab0,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01270.png,not offensive,not offensive
+MIMO_01236.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"৫০ জনযমনুষকে চাপা দেয় 4t*41 Luuzu WICE (III IIILIIE [ 80[6 08:
+EERমো
+১ জনকে বাচানোর জন্য",0.2367,৫০ জন মানুষকে চাপা দেয় ১ জনকে বাচানোর জন্য,0.4706,0.3176,True,False,,Img/fb 133.jpg,723,495,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01236.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01236.png,0.33195,0,38,train,,bengali,ae83144ee9382dcf,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01236.png,not offensive,not offensive
+MIMO_01590.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"৪s৩?য
+২০২৩ সালে ভালো কিছু হবে আশায় আমি",0.4381,*২০২২ ২০২৩ সালে ভালো কিছু হবে আশায় আমি,0.8718,0.8205,False,False,,Img/fb 603.jpg,548,480,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01590.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01590.png,0.437956,0,15,test,,bengali,bc80713666ce5e2d,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01590.png,not offensive,not offensive
+MIMO_01795.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"প্রসঙ্গ যখন অপরিসীম গুরুত্বের
+উদ্দীপকের গুরুজত্ব অপরিসীম পোস্টিং
+তখন নামাজই সেরা",0.4732,প্রসঙ্গ যখন অপরিসীম গুরুত্বের তখন নামাজই সেরা,0.5625,0.4625,True,False,,Img/fb 860.jpg,960,547,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01795.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01795.png,0.25,0,51,train,,bengali,eb8510f2dc1cc756,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01795.png,not offensive,not offensive
+MIMO_01443.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"আমি চিনি গো চিনি তোমারে ওগো বিদেশিনী Menetunnctonবাংলা hojchoi লে বিদেশিনী
+কে রে বাড়া তুই; তুই চিনিস আযাকে]",0.5979,আমি চিনি গো চিনি তোমারে ওগো বিদেশিনী *লে বিদেশিনী কে রে বাড়া তুই; তুই চিনিস আমাকে|,0.7453,0.713,False,False,,Img/fb 402.jpg,1440,1110,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01443.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01443.png,0.166667,0,27,train,,bengali,d953a6ac9accd90a,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01443.png,offensive,offensive
+MIMO_01325.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"বিকাল ৫ টা বাজে
+রোজা
+ব্জী
+রোজা
+আমি
+Ratid",0.5654,বিকাল ৫ টা বাজে রোজা রোজা আমি রোজা,0.75,0.725,False,False,,Img/fb 252.jpg,720,550,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01325.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01325.png,0.333333,0,28,train,,bengali,c8d8bfa7a1e0e8a1,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01325.png,not offensive,not offensive
+MIMO_01661.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"স্তুূলেবিপি টাসি আইসিটি বই যখন আমাকে মোবাইল ও নিয়ে জ্ঞান দেয়
+আমি:-",0.5233,স্কুলের আইসিটি বই যখন আমাকে মোবাইল ও কম্পিউটার নিয়ে জ্ঞান দেয় আমি:-,0.6866,0.6364,False,False,,Img/fb 696.jpg,698,637,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01661.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01661.png,0.34384,0,10,val,,bengali,bea4cba4576816d8,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01661.png,not offensive,not offensive
+MIMO_01633.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"#+4#44~4#418[_^18M185
+*কুরআন তেলাওয়াত
+ডিপ্রেশন",0.5604,*কুরআন তেলাওয়াত ডিপ্রেশন,0.5714,0.5476,True,False,,Img/fb 661.jpg,819,1017,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01633.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01633.png,0.235988,23,0,train,,bengali,d67ee90912c62b39,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01633.png,not offensive,not offensive
+MIMO_01124.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"সুন্দরী অনলাইন হয়েছে
+? g
+BANCIAl টছ LL
+সবার আগে ঈদমুবারাক' লিখে মেসেজ দিবো",0.39,সুন্দরী আনলাইন হয়েছে সবার আগে ঈদ মুবারক লিখে মেছেজ দিবো,0.7222,0.4861,True,False,,Img/fb 13.jpg,720,540,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01124.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01124.png,0.333333,0,30,train,,bengali,c83fb2c39cd8d984,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01124.png,not offensive,not offensive
+MIMO_01724.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"স্যার যখন ক্লাসে কোনো প্রশ্নের উত্তর লিখতে বলেন এবং লেখার পর স্যার খাতা না দেখেই চলে যান:
+8Iল8
+থূটটদ কশ্ুঃখ]l_ঈখদ",0.3527,স্যার যখন ক্লাসে কোনো প্রশ্নের উত্তর লিখতে বলেন এবং লেখার পর স্যার খাতা না দেখেই চলে যান:,0.7857,0.7857,False,False,,Img/fb 778.jpg,1440,1345,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01724.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01724.png,0.166667,0,8,val,,bengali,86eb9aee1d406dd0,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01724.png,not offensive,not offensive
+MIMO_01515.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"৮ ১০ টা বন্ধুর মিধ্যে আপনিইী সেই ভালো'বন্ধুটা
+@ মোবামক
+যে কিনা মিশন বাদ দিয়ে তারাবীহ পুরো ২০ রাকাতই পরেছেন",0.6767,৮ - ১০ টা বন্ধুর মধ্যে আপনিই সেই ভালো বন্ধুটা যে কিনা মিশন বাদ দিয়ে তারাবীহ পুরো ২০ রাকাতই পরেছেন,0.9143,0.419,True,False,,Img/fb 508.jpg,1588,2048,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01515.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01515.png,0.117188,27,0,train,,bengali,b4d3cb391b9c6644,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01515.png,not offensive,not offensive
+MIMO_01239.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"|
+FAICLATPE I
+ঈদে সালামী পাওয়ার পর যা মনে হয়
+aMc",0.4256,ঈদে সালামী পাওয়ার পর যা মনে হয়,0.6667,0.25,True,False,,Img/fb 138.jpg,1284,724,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01239.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01239.png,0.186916,0,52,train,,bengali,e8cdc1313ff31cc0,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01239.png,not offensive,not offensive
+MIMO_01801.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"03esn৪isগNigi৫ দোস্ত আজকেরাকনস্টি কিল্তু অনেক জমজমাটহইছে হ্যী ব্ত্বআমতমুবাদ্রিগুলী সুন্দর
+সারাবছরের গ্লানি ভালে গৌলীমি এখনএস
+Melnsieuigls
+72^ 7
+' URRSI
+AIIIRI] 9@}",0.3459,দোস্ত আজকের কনসার্ট কিন্তু অনেক জমজমাট হইছে হ্যা বন্ধু আতশবাজিগুলা অনেক সুন্দর সারাবছরের গ্লানি ভুলে গেলাম এখানে এসে,0.5096,0.2866,True,False,,Img/fb 868.jpg,1920,2046,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01801.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01801.png,0.117302,7,0,test,,bengali,b65684a0d97bc987,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01801.png,not offensive,not offensive
+MIMO_01719.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"ছেটি ভাইযরসথ ফাটইটের প্রস্তুতি নিচ্ছি
+সাহস থাকলে চলে আয়
+AJAIRA] I70
+8
+ভাইয়া আজ তোমায় হারবোই
+কারণ বাসীয়ি আজ কেউ নই
+৪",0.3517,ছোট ভাইয়ের সাথে ফাইটের প্রস্তুতি নিচ্ছি সাহস থাকলে চলে আয় ভাইয়া আজ তোমায় হারবোই কারণ বাসায় আজ কেউ নই,0.7881,0.3475,True,False,,Img/fb 771.jpg,2048,1886,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01719.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01719.png,0.117188,0,9,train,,bengali,c1cbacb470bc1772,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01719.png,not offensive,not offensive
+MIMO_01116.png,PNG,,MIMOSA,non-aggressive,,0.0,non-aggressive,,"আমিঃ কালকে পরীক্ষা আছে আজকে ক্লাসে যামুনা সারাদিন বাসায় পড়বো ভেতরের আমিঃ হ তুই কি বালডা পড়বি খুব ভালো জানা আছে
+BANCI_A 1PEI_I",0.5889,আমি: কালকে পরীক্ষা আছে আজকে ক্লাসে যামুনা সারাদিন বাসায় পড়বো ভেতরের আমি: হ তুই কি বালডা পড়বি খুব ভালো জানা আছে,0.8672,0.4141,True,False,,Img/fb 5.jpg,593,455,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01116.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01116.png,0.404722,0,28,train,,bengali,eeb1b5be6940180f,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01116.png,not offensive,not offensive
+MIMO_02808.png,PNG,,MIMOSA,others,,1.0,others,,"|am asking you for the last tilme
+@)
+@lahsin
+আমার রেফার করা লিংক ব্যবহার করে টিকটকইল্সটল করবি কিনা বল?",0.5884,আমার রেফার করা লিংক ব্যবহার করে টিকটক ইন্সটল করবি কিনা বল?,0.5625,0.375,True,False,,Img/fb 1917.jpg,1440,960,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_02808.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_02808.png,0.166667,0,40,train,,bengali,aa61872dd1f691d2,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_02808.png,not offensive,not offensive
+MIMO_00738.png,PNG,,MIMOSA,religious aggression,,1.0,religious aggression,,"RAMADHAL THE HORN OF AFRC4A
+রমজান মাসে রোজা থাকতে ভুইলো না কিন্তু !
+অনুবাদ: dhorockervcon",0.5968,রমজান মাসে রোজা থাকতে ভুইলো না কিন্তু !,0.4302,0.1395,True,False,,Img/blog 287.jpg,650,330,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_00738.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_00738.png,0.369231,0,59,val,,bengali,fb2696999e46464c,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_00738.png,offensive,offensive
+MIMO_04634.png,PNG,,MIMOSA,others,,1.0,others,,"nhk
+@""ল1|
+oniine হাসি থুশি
+এই বয়সে তো আমি প্যান্টের দড় বাঁধতেও শিখিনি
+n hh k",0.4944,এই বয়সে তো আমি প্যান্টের দড়ি বাঁধতেও শিখিনি,0.5733,0.5733,True,False,,Img/pin 22.jpg,564,652,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_04634.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_04634.png,0.368098,16,0,train,,bengali,8e3fb0c9c194cf8c,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_04634.png,not offensive,not offensive
+MIMO_03401.png,PNG,,MIMOSA,political aggression,,1.0,political aggression,,"আসন্ন পঞ্ায়েত নির্বাচনে নিজেদের সংগঠনকে শক্তিপালী গ[[]713[| কর্মসূচি BJP-য়
+El 34',141 পঞ্চায়েত ভোট; বুখ মজ্জবুত করার কর্মসূচি শুরু সুকান্তর
+প্ষিমবঙ্গবা
+*বিজেপি
+MEIES",0.358,আসন্ন পঞ্চায়েত নির্বাচনে নিজেদের সংগঠনকে শক্তিশালী করতে নয়া কর্মসূচি লক্ষ্য পঞ্চায়েত ভোট; বুথ মজবুত করার কর্মসূচি শুরু সুকান্তর *পশ্চিমবঙ্গবাসী *বিজেপি,0.7578,0.323,True,False,,Img/in 230.jpg,320,366,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_03401.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_03401.png,0.655738,15,0,train,,bengali,aa9f07e9b4da2618,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_03401.png,not offensive,offensive
+MIMO_02528.png,PNG,,MIMOSA,religious aggression,,1.0,religious aggression,,"টাকার নোট থুতু লাগিয়ে গোনা হয়, মদের দৌকীন হয়ে মাংসের দৌকীন এবং বেশ্যালয়ে যায়| তাই টাকা মন্দিরে দেওয়া উচিত নয়] পাপ হয়| মন্দিরে শুধু মাত্র ফুল দিতে হয় |",0.4355,"টাকার নোট থুতু লাগিয়ে গোনা হয়, মদের দোকান হয়ে মাংসের দোকান এবং বেশ্যালয়ে যায়| তাই টাকা মন্দিরে দেওয়া উচিত নয়| পাপ হয়| মন্দিরে শুধু মাত্র ফুল দিতে হয় |",0.9739,0.9613,False,False,,Img/fb 1636.jpg,713,722,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_02528.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_02528.png,0.33241,1,0,train,,bengali,afc0338c789649bb,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_02528.png,not offensive,offensive
+MIMO_04620.png,PNG,,MIMOSA,gendered aggression,,1.0,gendered aggression,,"বেকাপের পর একটি মেয়ে স্ট্যাটাস দিলো, দুধ দিয়ে কাল সাপ পুষে ছিলাম
+U০IEEEIU
+জোক্স ক্লাব
+সেই স্ট্যাটাসে ছেলেটি কমেন্ট করলো, ""সাপ কখনো ঋণ রাখে না"" দুধ যেমন খেয়েছি, কলা ও তেমন দিয়েছি",0.5426,"ব্রেকাপের পর একটি মেয়ে স্ট্যাটাস দিলো , দুধ দিয়ে কাল সাপ পুষে ছিলাম সেই স্ট্যাটাসে ছেলেটি কমেন্ট করলো, ""সাপ কখনো ঋণ রাখে না"" দুধ যেমন খেয়েছি, কলা ও তেমন দিয়েছি",0.8693,0.8864,False,False,,Img/pin 8.jpg,474,482,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_04620.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_04620.png,0.497925,2,0,train,,bengali,b8d8812f47c3d16d,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_04620.png,not offensive,not offensive
+MIMO_01347.png,PNG,,MIMOSA,gendered aggression,,1.0,gendered aggression,,"0১া
+মইয়ব ওজট হ্য় না ৩হ দু বলাহছ ৩৬
+7410&
+@৩9)9 ঢোয়া-CHOsA",0.349,মাইার ওজন হয় না ৩২ দু* বানাইছে ৩৬,0.3793,0.4655,True,False,,Img/fb 286.jpg,768,960,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01347.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01347.png,0.25,24,0,test,,bengali,d1a56e3fc0392b34,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01347.png,not offensive,not offensive
+MIMO_02479.png,PNG,,MIMOSA,gendered aggression,,1.0,gendered aggression,,"সমকামীদের একটা সুবিধা হল তাদের পয়খানী কখনো কর্ষা হয় না
+C0L3)2[1;7|770036",0.4716,সমকামীদের একটা সুবিধা হল তাদের পায়খানা কখনো কষা হয় না,0.7027,0.7838,False,False,,Img/fb 1587.jpg,540,540,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_02479.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_02479.png,0.444444,0,0,train,,bengali,ccb133ce1b192b36,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_02479.png,not offensive,offensive
+MIMO_02153.png,PNG,,MIMOSA,others,,1.0,others,,"রাশিয়া) ইউক্রেন যুদ্ধ হওযাী বিদ্যমান!
+ইউসুফ's Meme Posting
+শাহবাগীয়ান*
+24[_3^73 &]:5
+আমিগোৌ অহন একটীকনসটকরন দূরকীর",0.3967,"রাশিয়া, ইউক্রেন যুদ্ধ হওয়া বিদ্যমান! শাহবাগীয়ান* আমগো অহন একটা কনসার্ট করন দরকার",0.6055,0.5046,True,False,,Img/fb 1261.jpg,1920,1920,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_02153.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_02153.png,0.125,0,0,train,,bengali,a1c2fa3dc6631335,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_02153.png,not offensive,not offensive
+MIMO_00558.png,PNG,,MIMOSA,religious aggression,,1.0,religious aggression,,"কারণ তারা খায়, সেক্স্ কর!
+যারা আপনর মতা বয় তাদে: ক্রেন আপন হত্য করতে চান?
+পরিবর পোকদ
+বেহেশতে:
+হত্যা করে আপান মৃত্র পর করাথায় যাবেন সরমে করেন?
+2|ন8[[! hcrmtcrer  CCIn এ্রাণ Lit:l    Ehcimi
+তনন্ত সেেক তার যদ!
+ো আপকার সেহ বহেশতে কী আছে?",0.3365,"যারা আপনার মতো নয় তাদের কেন আপনি হত্যা করতে চান? কারণ তারা খায়, সেক্স করে ! এই ধরনের লোকদের হত্যা করে আপনি মৃত্যুর পর কোথায় যাবেন, মনে করেন? বেহেশতে ! তো আপনার সেই বেহেশতে কী আছে? অনন্ত সেক্স আর মদ !",0.371,0.1719,True,False,,Img/blog 107.jpg,502,588,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_00558.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_00558.png,0.408163,17,0,train,,bengali,daaa92a49ba6a94b,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_00558.png,offensive,offensive
+MIMO_03732.png,PNG,,MIMOSA,political aggression,,1.0,political aggression,,"BREAKING আসানসোলের খেলা খুব ভালো জমবে' [8500য0
+চুঢ IIM[8
+কাকা সিবিআই ডাকছিল০",0.3868,আসানসোলের খেলা খুব ভালো জমবে' কাকা সিবিআই ডাকছিল...,0.6351,0.3649,True,False,,Img/in 561.jpg,720,822,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_03732.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_03732.png,0.291971,15,0,train,,bengali,c46f953b948c3ec2,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_03732.png,offensive,offensive
+MIMO_01650.png,PNG,,MIMOSA,gendered aggression,,1.0,gendered aggression,,"ফেমিনিষ্ট বিয়ে করার আগেঃ
+4,৮
+আমরা বিয়া করমু কবে? ২০ লক্ষ টাকা কাবিনে বিয়ে করার পরঃ
+আমারে তালাক দিবি কবে?",0.5504,ফেমিনিষ্ট বিয়ে করার আগে: আমরা বিয়া করমু কবে? ২০ লক্ষ টাকা কাবিনে বিয়ে করার পর: আমাকে তালাক দিবি কবে?,0.9333,0.619,False,False,,Img/fb 680.jpg,720,924,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01650.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01650.png,0.25974,26,0,val,,bengali,e4a5669a9b5a198d,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01650.png,not offensive,not offensive
+MIMO_02643.png,PNG,,MIMOSA,gendered aggression,,1.0,gendered aggression,,"কে ওখানে
+আজ তো গেছি রক্ষা করো ঠাকুর",0.7355,কে ওখানে আজ তো গেছি রক্ষা করো ঠাকুর,1.0,0.3429,True,False,,Img/fb 1751.jpg,540,675,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_02643.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_02643.png,0.355556,24,0,train,,bengali,cc6e39b14a7c386a,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_02643.png,not offensive,not offensive
+MIMO_01931.png,PNG,,MIMOSA,others,,1.0,others,,"ছেড়ে দিয়েছি আমি;
+বিপ্লব
+পরীমনির ভিডিও লিংক পাওয়ার আশা",0.6594,"ছেড়ে দিয়েছি আমি, পরীমনির ভিডিও লিংক পাওয়ার আশা",0.8727,0.6182,False,False,,Img/fb 1032.jpg,1440,730,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01931.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01931.png,0.166667,0,59,train,,bengali,88a96656a69695fa,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01931.png,not offensive,not offensive
+MIMO_02346.png,PNG,,MIMOSA,religious aggression,,1.0,religious aggression,,"গায়ক: কনফার্ম জান্নাতি হতে হলে আল্লাহর বান্দা হতে হবে; নবির কালেমা পড়তে হবে; আর হাতেগোনা বিশেষ কিছু সাহাবিকে শুধু ভালোবাসতে হবে সচেতন শ্রোতা:
+IHAuulaseuckcututuuiurls t
+কনফার্ম শিয়া শয়তান! কনফার্ম শিয়া শয়তান!",0.5894,"গায়ক: কনফার্ম জান্নাতি হতে হলে আল্লাহর বান্দা হতে হবে, নবির কালেমা পড়তে হবে, আর হাতেগোনা বিশেষ কিছু সাহাবিকে শুধু ভালবাসতে হবে সচেতন শ্রোতা: কনফার্ম শিয়া শয়তান! কনফার্ম শিয়া শয়তান!",0.8654,0.5337,True,False,,Img/fb 1454.jpg,480,466,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_02346.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_02346.png,0.5,0,3,train,,bengali,946263c54eb2b74d,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_02346.png,not offensive,offensive
+MIMO_00739.png,PNG,,MIMOSA,religious aggression,,1.0,religious aggression,,"আম্মু, আমি কিন্তু ভাবাসলাম, রমজান সংযমের মাস|
+গণবাদ: dhumcckerycoin প়ি: Lirls: dhuim",0.395,"আম্মু, আমি কিন্তু ভাবাসিলাম, রমজান সংযমের মাস।",0.519,0.2025,True,False,,Img/blog 288.jpg,602,452,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_00739.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_00739.png,0.398671,0,30,train,,bengali,bcc3d3e121fc023e,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_00739.png,not offensive,not offensive
+MIMO_02870.png,PNG,,MIMOSA,gendered aggression,,1.0,gendered aggression,,"মেয়়েদের স্থায়া ক্যাম্পাস রান্নাঘরে"" বলার পর ভিএনএসসি প্রটেস্ট থকে পালিয়ে যাচ্ছি
+ভিকাকুননিসা নূন ক্কুল এন্ড কলেজ VUARINMSA SOEKASCILALCCULECE
+এড
+মান চিবাকনিসাল ধনিমডিতে ভনে",0.3497,"""মেয়েদের স্থায়ী ক্যাম্পাস রান্নাঘরে"" বলার পর ভিএনএসসি প্রটেস্ট থেকে পালিয়ে যাচ্ছি",0.454,0.3908,True,False,,Img/fb 1979.jpg,720,518,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_02870.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_02870.png,0.333333,0,33,train,,bengali,a7d8ae919624327b,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_02870.png,not offensive,offensive
+MIMO_01941.png,PNG,,MIMOSA,others,,1.0,others,,"২০৪৮ সালে আমেরিকার প্রেসিডেন্ট ছয়ে তালেবান ধ্বহস করবো তালেবাচ ঃ Sadlnalnl
+এইবারের মতো ক্ষমা করে দিলে হয়না স্যার?",0.5233,২০৪৮ সালে আমেরিকার প্রেসিডেন্ট ছয়ে তালেবান ধ্বংস করবো তালেবান ঃ এইবারের মতো ক্ষমা করে দিলে হয়না স্যার?,0.8938,0.4071,True,False,,Img/fb 1042.jpg,697,868,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01941.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01941.png,0.276498,23,0,train,,bengali,daf874836c79a344,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01941.png,not offensive,offensive
+MIMO_02687.png,PNG,,MIMOSA,others,,1.0,others,,"Sটী nভ Dine
+রঙের নামকরে কৃত্রিম রং' খাওয়ায় দিবো"" ~থোশিরাম [মংসের 4 নমকিরে ক্রুত্তা-বিলাই খাওয়ায় দিবো
+deall done
+সীচ্চ)",0.4239,কাচ্চি ভাই জর্দা রঙের নাম করে 'কৃত্রিম রং' খাওয়ায় দিবো* খাশির মাংসের নাম করে কুত্তা-বিলাই খাওয়ায় দিবো,0.6239,0.1111,True,False,,Img/fb 1795.jpg,720,960,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_02687.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_02687.png,0.25,30,0,test,,bengali,d4eca4afa521b0f2,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_02687.png,not offensive,not offensive
+MIMO_00762.png,PNG,,MIMOSA,religious aggression,,1.0,religious aggression,,"বালের বেহেশত ওয়াই-ফাই নাই!
+4
+অনুবাদ: dhornockerynet
+LYNCH",0.6787,কি বালের বেহেশত ওয়াই-ফাই নাই!,0.4107,0.25,True,False,,Img/blog 311.jpg,650,651,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_00762.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_00762.png,0.368664,0,0,train,,bengali,c566c20b197c5b9b,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_00762.png,not offensive,not offensive
+MIMO_03614.png,PNG,,MIMOSA,political aggression,,1.0,political aggression,,কি ভাবলেন? ঘুগনি ঝালমুড়ি বিক্রি করে কোটিপতি হলেন? অডিটার নিয়ে গিয়ে ৭৫% ২৫% বুঝিয়ে আসবো,0.6359,কি ভাবলেন? ঘুগনি ঝালমুড়ি বিক্রি করে কোটিপতি হলেন? অডিটার নিয়ে গিয়ে ৭৫% ২৫% বুঝিয়ে আসবো,1.0,0.3488,True,False,,Img/in 443.jpg,480,559,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_03614.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_03614.png,0.429338,17,0,train,,bengali,d41bed4027f40abd,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_03614.png,not offensive,offensive
+MIMO_01968.png,PNG,,MIMOSA,others,,1.0,others,,"@arifzreni
+আমার বাসায় কারা যেনো এসেছে খালী দরজা খুলতে বলছে
+8838{4
+RAE
+This is Rab খ্যামকিম্যাগী দরজা খোল ৮",0.3718,আমার বাসায় কারা যেনো এসেছে খালী দরজা খুলতে বলছে খ্যামকিম্যাগী দরজা খোল,0.6698,0.5472,True,False,,Img/fb 1070.jpg,960,960,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_01968.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_01968.png,0.25,0,0,train,,bengali,b0e703dae74691b1,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_01968.png,offensive,offensive
+MIMO_02279.png,PNG,,MIMOSA,political aggression,,1.0,political aggression,,চুপ করে বােস লি বেড়াল] ফ্যাসিবাদীর কোনো মনবাধিকার নেই],0.5238,চুপ করে বােস লি বেড়াল। ফ্যাসিবাদীর কোনো মনবাধিকার নেই।,1.0,0.9623,False,False,,Img/fb 1387.jpg,1042,1144,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_02279.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_02279.png,0.20979,10,0,train,,bengali,f8b880973f24a1db,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_02279.png,not offensive,not offensive
+MIMO_04650.png,PNG,,MIMOSA,others,,1.0,others,,"5797""6
+565
+|9553
+(দোয়া একটাই) সে যেনো এমন একটা স্মাট বর পায়",0.5639,(দোয়া একটাই) সে যেনো এমন একটা স্মাট বর পায়,0.7241,0.6724,False,False,,Img/pin 38.jpg,473,866,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_04650.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_04650.png,0.277136,54,0,train,,bengali,abb177d0121c97cc,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_04650.png,not offensive,not offensive
+MIMO_03628.png,PNG,,MIMOSA,political aggression,,1.0,political aggression,,"ABP Ananda 1h LIVE
+তৃণমূলের দু একটা লোক চুরি করেছে তবে বেশিরভাগটাই ভাল : সৌগত রায়
+#SougataRoy #TMC #BJP #Scam #Corruption
+narada
+Era0a দIs 39]981488",0.6008,"তৃণমূলের দু'একটা লোক চুরি করেছে, তবে বেশিরভাগটাই ভাল : সৌগত রায় #",0.4296,0.7042,False,False,,Img/in 457.jpg,700,691,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MIMOSA/MIMO_03628.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MIMOSA/MIMO_03628.png,0.342857,0,1,train,,bengali,b6c9dc03719cc639,/kaggle/temp/HAMLET/images/MIMOSA/MIMO_03628.png,offensive,not offensive
+MUTE_02942.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"এলোমেলো বাতাসে উড়িয়েছে লুঙ্গির আঁচল
+সেহসবুক মাশা ডারসন ২",0.3519,এলোমেলো বাতাসে উড়িয়েছে লুঙ্গির আচল,0.6207,0.3621,True,False,,Memes/KAM (739).jpg,552,456,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_02942.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_02942.png,0.434783,0,21,train,MUTE_02942.png,bengali,ad8d9332840fef61,/kaggle/temp/HAMLET/images/MUTE/MUTE_02942.png,not offensive,not offensive
+MUTE_02428.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"ONfpAR $৯188
+fallf baiioiat mialiihaii Cfrkaa Elibaji {[EHg 97;'18}94/| কি! পলাপান ভাইবার, হোয়াটস অ্যাপ বন্ধ করায় ফেবরুতে সরকার বিরোধী স্ট্যাটাস দিতেছ fall bair UfmJaaa lall uaii ofP Jaaa fakl baiioff Jaaa faliuaii Off Auatalib?ir Off dঙa faki baii CITAd
+সরকারের নিরাপত্তায় ফেসবুকও বন্ত্ করো!",0.275,"কি! পোলাপান ভাইবার,হোয়াটস অ্যাপ বন্ধ করায় ফেবুতে সরকার বিরোধী স্ট্যাটাস দিতেছ! ঐ সরকারের নিরাপত্তায় ফেসবুকও বন্ধ করো!",0.3951,0.2622,True,False,,Memes/KAM (243).jpg,618,826,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_02428.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_02428.png,0.290557,30,0,train,MUTE_02428.png,bengali,91b58b5b72cab48c,/kaggle/temp/HAMLET/images/MUTE/MUTE_02428.png,not offensive,offensive
+MUTE_03698.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"সেই মুহুর্ত
+যখন বুঝতে পীরও না ফ্যান চালিয়ে ঘুমাবে না ফ্যান বন্ধ করে ঘুমাবে!
+@Achintya",0.8104,সেই মুহুর্ত যখন বুঝতে পারও না ফ্যান চালিয়ে ঘুমাবে না ফ্যান বন্ধ করে ঘুমাবে !,0.881,0.869,False,False,,Memes/ovodro_img (480).jpg,1128,1080,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_03698.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_03698.png,0.212766,0,5,train,MUTE_03698.png,bengali,fa8dc4361b69e491,/kaggle/temp/HAMLET/images/MUTE/MUTE_03698.png,not offensive,not offensive
+MUTE_00283.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"SpainyPortugal,France discovers a newland 9[[[[[[[[[[[[13[[[0[ Great Britain
+আমিচলে এসেছি",0.4547,"Spain, Portugal, France discovers a new land   *Great Britain   আমি চলে এসেছি",0.8667,0.6133,False,False,,Memes/bamboo-vaiya (288).jpg,1080,837,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00283.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00283.png,0.222222,0,27,train,MUTE_00283.png,english,96c9eab6e7344816,/kaggle/temp/HAMLET/images/MUTE/MUTE_00283.png,offensive,offensive
+MUTE_03880.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"পারবো না হতে আমি রোমিও
+2.0 Meme অভদ্র",0.7252,পারবো না হতে আমি রোমিও,0.5946,0.6486,False,False,,Memes/ovodro_img (662).jpg,720,749,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_03880.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_03880.png,0.320427,4,0,valid,MUTE_03880.png,bengali,faa984d4d093ca9b,/kaggle/temp/HAMLET/images/MUTE/MUTE_03880.png,not offensive,not offensive
+MUTE_00213.png,PNG,,MUTE,not-hate,,0.0,not-hate,,এই তুমি আর PUBG খেলবানা কেন? কারন গেমের ভিতরেও তমিরিনার মারা গেলে আমি সহ্য করতে ১৪ বসন্ত পার করা নিব্বিঃ,0.8136,-এই তুমি আর PUBG খেলবানা   -কেন   -কারন গেমের ভিতরেও তুমি মারা গেলে আমি সহ্য করতে পারিনা   ১৪ বসন্ত পার করা নিব্বিঃ,0.8774,0.8641,False,False,,Memes/bamboo-vaiya (215).jpg,1976,1859,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00213.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00213.png,0.121457,0,7,train,MUTE_00213.png,bengali,bec7e8035cf22568,/kaggle/temp/HAMLET/images/MUTE/MUTE_00213.png,not offensive,not offensive
+MUTE_02160.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"Bin_lllushl[8ge LBLBDeBEEEB]
+বর্ষা তুমি ছিলা নাতাই তোমার বোনেরসাথে করছি
+শয়তান কিংকরেছিস তু আমার বোনের সাথেগ?
+চেতো কেন?আমি তো
+তোমার বোলের সাথে শপিং করছি",0.4343,বর্ষা তুমি ছিলা না তাই তোমার বোনের সাথে করছি শয়তান কি করেছিস তুই আমার বোনের সাথে?? চেতো কেন? আমি তো তোমার বোনের সাথে শপিং করছি,0.7733,0.34,True,False,,Memes/KAM (109).jpg,350,527,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_02160.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_02160.png,0.455408,40,0,train,MUTE_02160.png,bengali,e419bb8466861b7b,/kaggle/temp/HAMLET/images/MUTE/MUTE_02160.png,not offensive,not offensive
+MUTE_02130.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"চারিদিকে মোটা থেকে চিকন হওয়ার হিড়িক
+আগে এখন হিমেশ রেশাম্মিয়া
+সোমশ্ার ফংনাম তো এদরভৌধিকবনয
+আগে এেখন অপু বিশ্বাস",0.6023,চারদিকে মোটা থেকে চিকন হওয়ার হিড়িক! আগে এখন হিমেশ রেশাম্মিয়া আগে এখন অপু বিশ্বাস,0.7257,0.354,True,False,,Memes/KAM (94).jpg,320,539,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_02130.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_02130.png,0.445269,49,0,train,MUTE_02130.png,bengali,9f2426f620133bf9,/kaggle/temp/HAMLET/images/MUTE/MUTE_02130.png,not offensive,not offensive
+MUTE_01551.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"ওত৩Mণ পিE্রMঞ্ছু
+আরআমারবউসেটা
+শ্যাম্পুভরেমাথায় মেখেনিয়েছিলো
+রাতেআমার খোঁপায় পিঁপড়ে ধরে গেছিলো",0.4698,আর আমার বউ সেটা শ্যাম্পু ভেবে মাথায় মেখে নিয়েছিলো  রাতে আমার খোঁপায় পিপড়ে ধরে গেছিলো,0.732,0.5052,True,False,,Memes/direct-offense (36).jpg,720,625,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_01551.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_01551.png,0.333333,0,16,test,MUTE_01551.png,bengali,eb36c5a3378b0d0c,/kaggle/temp/HAMLET/images/MUTE/MUTE_01551.png,not offensive,not offensive
+MUTE_02410.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"মুখে সিগারেট নিয়ে মেয়েদের ইমপ্রেস করার সময় fbcon /uradhuraaa fb cumn/uradhuaaa
+URADHURA TROLL
+নিজেকে যেরকম দেখতে আসলে যেরকম দেখতে লাগছে ভাবি লাগে",0.5611,মুখে সিগারেট নিয়ে মেয়েদের ইমপ্রেস করার সময় নিজেকে যেরকম দেখতে লাগছে ভাবি আসলে যেরকম দেখতে লাগে,0.5102,0.7415,False,False,,Memes/KAM (234).jpg,403,335,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_02410.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_02410.png,0.595533,0,20,train,MUTE_02410.png,bengali,a71678da66912d87,/kaggle/temp/HAMLET/images/MUTE/MUTE_02410.png,offensive,not offensive
+MUTE_01250.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"Rickshawala asking for ভাড়া on a rainy day 4 ৫ =ি
+laa babba 5 coe
+মt",0.5371,"Rickshawala asking for ভাড়া on a rainy day :     laa baba, 5 crore",0.8235,0.7941,False,False,,Memes/bangla-memes (147).jpg,1080,755,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_01250.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_01250.png,0.222222,0,36,train,MUTE_01250.png,english,81afa8d616d5f2c8,/kaggle/temp/HAMLET/images/MUTE/MUTE_01250.png,not offensive,not offensive
+MUTE_00076.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"এত বার নিষেধ কারার পরেও কেন তুই প্রেমে পরলি?
+আরে বাবু , মনের মিলনে কি আর condom লাগানো যায়?",0.8004,"এত বার নিষেধ করার পরেও কেন তুই প্রেমে পরলি ?   আরে বাবু, মনের মিলনে কি আর condom লাগানো যায় ?",0.9886,0.1705,True,False,,Memes/bamboo-vaiya (76).jpg,2048,1345,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00076.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00076.png,0.117188,0,41,train,MUTE_00076.png,bengali,8baf0d31683b79c4,/kaggle/temp/HAMLET/images/MUTE/MUTE_00076.png,not offensive,not offensive
+MUTE_00143.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"*Ammu with sir* Amimnu: six, চামরী আপনার হাডিডিি আমার That moment * Me
+lmmnu
+Sir",0.5614,"*Ammu with sir*  Ammu: sir, চামড়া আপনার হাড্ডি আমার  *That moment*   Me    Ammu   Sir",0.8649,0.8514,False,False,,Memes/bamboo-vaiya (144).jpg,1072,1072,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00143.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00143.png,0.223881,0,0,test,MUTE_00143.png,mixed,f699c7b8aa487107,/kaggle/temp/HAMLET/images/MUTE/MUTE_00143.png,not offensive,offensive
+MUTE_01395.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"চশlncচiir
+এE|||[
+gElk:
+Icll Cltl
+আমাদের সময় ১০ টাকার দুধ শেষ করতে পারতাম না চোষী 5[[8[[ মোচচোষা চোষা চোমচোমlচষl চোষী চোমা চোনাচচোমী
+এখন তো ১০ টাকায় কেউ দেখতেও দেয় না!",0.3628,আমাদের সময় ১০ টাকার দুধ শেষ করতে পারতাম না    এখন তো ১০ টাকায় কেউ দেখতেও দেয় না !,0.4938,0.4812,True,False,,Memes/chosha (11).jpg,534,534,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_01395.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_01395.png,0.449438,0,0,test,MUTE_01395.png,bengali,e8ade4a83e620e75,/kaggle/temp/HAMLET/images/MUTE/MUTE_01395.png,not offensive,not offensive
+MUTE_00282.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"Kids are now d days 0
+WWhen Was a kid 9
+BANGLA PATHETIC",0.576,Kids are now a days :    When I was a Kid :,0.5636,0.5273,True,False,,Memes/bamboo-vaiya (287).jpg,1080,784,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00282.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00282.png,0.222222,0,33,train,MUTE_00282.png,english,ae93ec771201f4c3,/kaggle/temp/HAMLET/images/MUTE/MUTE_00282.png,not offensive,not offensive
+MUTE_02851.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"আপনিকিচোোরটাকে নাস্যাির; তবেৌচচোরের ধরপপরেছঢ? ফিংগারপপ্রিন্ট আছোো আটিয়াতিত দলাছার
+কোথায়
+আমার গল",0.305,"আপনি কি চোরটাকে ধরতে পেরেছেন? না স্যার, তবে চোরের ফিঙ্গারপ্রিন্ট আছে! কোথায়?? আমার গালে",0.4421,0.6,False,False,,Memes/KAM (648).jpg,480,400,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_02851.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_02851.png,0.5,0,20,train,MUTE_02851.png,bengali,ff216ef2a40c49b1,/kaggle/temp/HAMLET/images/MUTE/MUTE_02851.png,not offensive,not offensive
+MUTE_04223.png,PNG,,MUTE,not-hate,,0.0,not-hate,,মখ ফজিলাতুম্নেছার একস লাইফে বযাক আসতে চায় আমিঃ- TANRAIL SQrCCSITi,0.4927,যখন ফজিলাতুন্নেছার এক্স লাইফে ব্যাক আসতে চায়    লে আমিঃ,0.6,0.4923,True,False,,Memes/tangaila (201).jpg,480,480,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_04223.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_04223.png,0.5,0,0,valid,MUTE_04223.png,bengali,82eaa8bfbda585c0,/kaggle/temp/HAMLET/images/MUTE/MUTE_04223.png,not offensive,not offensive
+MUTE_03010.png,PNG,,MUTE,not-hate,,0.0,not-hate,,|f winning LOTTERY was an Olympic Sport 'Le জসীম,0.6445,If winning LOTTERY was an olympic Sport   *Le  জসীম,0.9787,0.9787,False,False,,Memes/nurani-memes (11).jpg,344,262,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_03010.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_03010.png,0.697674,0,28,train,MUTE_03010.png,english,9deab3895e0583e2,/kaggle/temp/HAMLET/images/MUTE/MUTE_03010.png,not offensive,not offensive
+MUTE_00870.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"Soreone লালডা না কালাডা?
+Me
+বাা
+তোের নানির সাউয়াডা",0.5909,Someone : লালডা না কালাডা ?      Me তোর নানির সাউয়াডা,0.88,0.84,False,False,,Memes/Bangla Thug Life (343).jpg,540,572,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00870.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00870.png,0.41958,6,0,train,MUTE_00870.png,mixed,ea85903795688f6b,/kaggle/temp/HAMLET/images/MUTE/MUTE_00870.png,not offensive,not offensive
+MUTE_04039.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"GIRL: আমার সাথে বুঝে শুনে কথা বলবা ME: কেনো? তুমি কি দেশের PRESIDENT? GIRL: কারণ.
+(
+আসরি অনেক ত্যাজ",0.535,GIRL :  আমার সাথে বুঝে শুনে কথা বলবা  ME : কেনো ? তুমি কি দেশের PRESIDENT    GIRL:  কারণ...    আমার অনেক ত্যাজ,0.967,0.8571,False,False,,Memes/tangaila (14).jpg,946,960,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_04039.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_04039.png,0.25,2,0,train,MUTE_04039.png,mixed,857249718ca693fe,/kaggle/temp/HAMLET/images/MUTE/MUTE_04039.png,not offensive,not offensive
+MUTE_02491.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"[SIYIIY [IUBIBRRNIEB)
+জান পানি খেলে কি রোজা ভাঙ্গে?
+FB.EUM/ETOKHUSHI
+না জীন তবে পানি পীন করলে রৌজা ভাঙ্গে",0.3249,জান পানি খেলে কি রোজা ভাঙ্গে? না জান তবে পানি পান করলে রোজা ভাঙ্গে,0.6139,0.5545,True,False,,Memes/KAM (288).jpg,1370,1443,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_02491.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_02491.png,0.16632,6,0,train,MUTE_02491.png,bengali,ba1d8436b342db33,/kaggle/temp/HAMLET/images/MUTE/MUTE_02491.png,not offensive,not offensive
+MUTE_02322.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"J_34E:_$5$
+তুমি জান?আমার রূপের রহস্য কি?
+fl.oumljhalliasss
+ফেইসবুকে ফটোশপ আর বাইরে আটা ময়দা",0.4879,তুমি জান? আমার রূপের রহস্য কি?  ফেইসবুকে ফটোশপ আর বাইরে আটা ময়দা,0.7045,0.5795,True,False,,Memes/KAM (190).jpg,712,957,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_02322.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_02322.png,0.250784,30,0,train,MUTE_02322.png,bengali,d0f666ce0e4978cc,/kaggle/temp/HAMLET/images/MUTE/MUTE_02322.png,not offensive,not offensive
+MUTE_01292.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"places I'Il visit after the quarantine period is over
+ব্রাংলা  33] ৫kij |>০",0.4161,places I'll visit after the qurantine period is over :,0.7183,0.7324,False,False,,Memes/bangla-memes (189).jpg,1080,1275,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_01292.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_01292.png,0.188235,18,0,train,MUTE_01292.png,english,93f3ccec66c4b848,/kaggle/temp/HAMLET/images/MUTE/MUTE_01292.png,not offensive,not offensive
+MUTE_01154.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"When you buy the ১ লাখ টাকার গরু in ৬০ হাজার টাকা 310 *!4313144 91+89880^414446%59949
+বাংচচামম-স",0.4218,When you buy the ১ লাখ টাকার গরু  in ৬০ হাজার টাকা,0.5213,0.4894,True,False,,Memes/bangla-memes (51).jpg,561,469,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_01154.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_01154.png,0.427807,0,19,train,MUTE_01154.png,mixed,abf5d462b9259e10,/kaggle/temp/HAMLET/images/MUTE/MUTE_01154.png,not offensive,not offensive
+MUTE_02603.png,PNG,,MUTE,not-hate,,0.0,not-hate,,"akib Tral siakib Trolls a৮b Trlstavib s Trolls আগভবতাম পডােখা এতযসোজজ মানুষ কেমনে ফেইল করে?
+HIEBHF
+akib Trolls akbis Tron b's Trollselkbis Trolls আর এখনভাবি পড়া লেখা এত্ত কঠিন মানুষ কেমনে পাশ করে?
+TRQLLs",0.4472,"আগে ভাবতাম পড়ালেখা এত সোজা, মানুষ কেমনে ফেইল করে? আর এখন ভাবি... পড়ালেখা এত্ত কঠিন, মানুষ কেমনে পাশ করে?",0.4257,0.3465,True,False,,Memes/KAM (400).jpg,744,827,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_02603.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_02603.png,0.290206,12,0,train,MUTE_02603.png,bengali,c1611dc3171dd2fc,/kaggle/temp/HAMLET/images/MUTE/MUTE_02603.png,not offensive,not offensive
+MUTE_03941.png,PNG,,MUTE,hate,,1.0,hate,,"ইন্টারণাল 75% এক্স]াম #) প্রজেক্ট #1#) এটন্ডেন্স সযপ্ি
+সেমিস্টার
+স্টুডেন্ট
+@Achluu৫ye",0.5641,প্রজেক্ট **     ইন্টারনাল এক্সাম **    75% এটেন্ডেন্স     সাপ্লি *     সেমিস্টার    স্টুডেন্ট,0.5195,0.1688,True,False,,Memes/ovodro_img (723).jpg,1440,969,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_03941.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_03941.png,0.166667,0,39,train,MUTE_03941.png,bengali,97f8d41cb817b886,/kaggle/temp/HAMLET/images/MUTE/MUTE_03941.png,offensive,not offensive
+MUTE_01463.png,PNG,,MUTE,hate,,1.0,hate,,"চোঙো চোঙচচোঙlোslচaচোোষi met চচeI_uচl:৩ চচোচচচel
+""st""3[E%৮
+বয়ফ্েন্ডকে নিয়ে সিনেমা হলে ঢোকার সময় চৌষী চোষা চোষচবচচHোছাচোচচোচচোষাচোষ
+বেরোনোরাপর",0.3086,বয়ফ্রেন্ডকে নিয়ে সিনেমা হলে ঢোকার সময়   বেরোনোর পর,0.338,0.4014,True,False,,Memes/chosha (79).jpg,534,534,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_01463.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_01463.png,0.449438,0,0,valid,MUTE_01463.png,bengali,97a11a97a58ea1da,/kaggle/temp/HAMLET/images/MUTE/MUTE_01463.png,not offensive,not offensive
+MUTE_00072.png,PNG,,MUTE,hate,,1.0,hate,,"3|8ল10দৈগ২০১[
+ArN] Binnivicunj সciসcি
+@Bamboovaiya
+S  313| / কি?
+111[1]{9{[!$377[|591107[3{181$[
+10173104414 4]
+স্যার, এইটা একধরনের Gultun ফার্মেসি তে পাওয়া যায়",0.2888,"strawbeery কি ?  স্যার, এইটা একধরনের condom ফার্মেসি তে পাওয়া যায়",0.3517,0.2069,True,False,,Memes/bamboo-vaiya (72).jpg,1399,2048,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00072.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00072.png,0.117188,38,0,valid,MUTE_00072.png,mixed,c4acb3c627d1273a,/kaggle/temp/HAMLET/images/MUTE/MUTE_00072.png,offensive,offensive
+MUTE_03265.png,PNG,,MUTE,hate,,1.0,hate,,"বোঝেনা সে বোঝেনা oNvo MEMঞS Z 0 ""0774৬ মমানন}
+ত্রমি চেটেচেটে ছাড়াহবলিক খাইনা",0.1813,বোঝে না সে বোঝে না   আমি চেটে চেটে ছাড়া হরলিক্স খাই না,0.5067,0.4933,True,False,,Memes/ovodro_img (42).jpg,1682,2015,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_03265.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_03265.png,0.119107,20,0,train,MUTE_03265.png,bengali,ba5a82fa2445a97d,/kaggle/temp/HAMLET/images/MUTE/MUTE_03265.png,not offensive,not offensive
+MUTE_01134.png,PNG,,MUTE,hate,,1.0,hate,,"who will you vote for in this election?
+awami awami awami awami awani awami bnpl league league league league league league JP",0.76,who will you vote for in this election?    awami league    awami league   awami league   awami league    awami league     awami league     awami league     bnp/JP,0.6985,0.5,True,False,,Memes/bangla-memes (31).jpg,1200,800,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_01134.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_01134.png,0.2,0,40,train,MUTE_01134.png,english,ea6aaa0dc565e3c2,/kaggle/temp/HAMLET/images/MUTE/MUTE_01134.png,not offensive,not offensive
+MUTE_01411.png,PNG,,MUTE,hate,,1.0,hate,,"গারলফ্রেন্ড
+সদচIচচচনয়চচচচIচTEIRTোছIচোবIচচোE;T চো
+I৬CItIn৫চ
+অনেকাহয়েছে ছাড়ো এবার
+চোষী
+বৌদি
+হয়ে যাক আরো একবার",0.4642,গালফ্রেন্ড    অনেক হয়েছে ছাড়ো এবার    বৌদি   হয়ে যাক আরো একবার,0.5045,0.4505,True,False,,Memes/chosha (27).jpg,534,534,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_01411.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_01411.png,0.449438,0,0,train,MUTE_01411.png,bengali,d2b1b3161f8706e9,/kaggle/temp/HAMLET/images/MUTE/MUTE_01411.png,not offensive,not offensive
+MUTE_00201.png,PNG,,MUTE,hate,,1.0,hate,,"Angel Sadia Messaged you
+ভাইয়া আমাকেপ্লিজ১ হাজারটাকাদিন আমারস্বামীর নুনুতে গলগন্ড রোগহইছে",0.7682,Angel Sadi Messaged you   ভাইয়া আমাকে প্লিজ ১ হাজার টাকা দিন ।   আমার স্বামীর নুনুতে গলগন্ড রোগ হইছে ।,0.9263,0.8901,False,False,,Memes/bamboo-vaiya (203).jpg,1118,960,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00201.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00201.png,0.214669,0,17,train,MUTE_00201.png,mixed,eaaa81ab44d5e699,/kaggle/temp/HAMLET/images/MUTE/MUTE_00201.png,not offensive,offensive
+MUTE_03998.png,PNG,,MUTE,hate,,1.0,hate,,"দেবতোমারকোোকড়ানো চুলোগুলোপুেঁড়ে গেছৌশুনলাম]
+at thelellareutaingl
+না মানেএমাজনের জিঙ্গের আগুন লেগগেছে শুনলাম",0.2736,দেব তোমার কোকড়ানো চুলো গুলো পুড়ে গেছে শুনলাম !  What the hell are u talking !  না মানে এমাজানের জঙ্গের আগুন লেগেছে শুনলাম,0.8034,0.2963,True,False,,Memes/ovodro_img (781).jpg,1761,2015,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_03998.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_03998.png,0.119107,15,0,train,MUTE_03998.png,mixed,b6435c5da0d76e28,/kaggle/temp/HAMLET/images/MUTE/MUTE_03998.png,not offensive,not offensive
+MUTE_00158.png,PNG,,MUTE,hate,,1.0,hate,,"BANGLA PATHIETIIC
+BANCLA PATHETIC
+দিন দিন দেখি শুধু সুন্দর হইতেছ | রূপের রহস্য কি তোমার?
+BREAKUP.",0.7204,দিন দিন দেখি শুধু সুন্দর হইতেছ । রূপের রহস্য কি তোমার ?   BREAK UP...,0.6237,0.3011,True,False,,Memes/bamboo-vaiya (160).jpg,1095,720,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00158.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00158.png,0.219178,0,41,train,MUTE_00158.png,bengali,c878966d63c2b56a,/kaggle/temp/HAMLET/images/MUTE/MUTE_00158.png,not offensive,not offensive
+MUTE_04131.png,PNG,,MUTE,hate,,1.0,hate,,"বাবাঃ আমার মেয়ে mbbs করবে
+মেয়েঃ",0.7614,বাবাঃ আমার মেয়ে mbbs করবে    মেয়েঃ,1.0,1.0,False,False,,Memes/tangaila (107).jpg,480,452,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_04131.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_04131.png,0.5,0,7,train,MUTE_04131.png,bengali,f48be4797cc00f19,/kaggle/temp/HAMLET/images/MUTE/MUTE_04131.png,not offensive,not offensive
+MUTE_00077.png,PNG,,MUTE,hate,,1.0,hate,,"উফফফ
+কি হইছে ?
+তোমার জামা থেকে এত দুর্গন্ধ কেন? তুমি Central womens College এর সামনে দিয়ে আসো ?
+আসি না; আমি ওখানেই পাড়ি",0.7241,"উফফফ   কি হইছে?  তোমার জামা থেকে এত দুর্গন্ধ কেন ? তুমি Central womens College  এর সামনে দিয়ে আসো ?  আসি না , আমি ওখানেই পড়ি",0.9913,0.0522,True,False,,Memes/bamboo-vaiya (77).jpg,1212,2048,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00077.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00077.png,0.117188,49,0,test,MUTE_00077.png,mixed,c16ba433c63cd197,/kaggle/temp/HAMLET/images/MUTE/MUTE_00077.png,not offensive,not offensive
+MUTE_00435.png,PNG,,MUTE,hate,,1.0,hate,,"&@oupe z9ne0; [@auan৫
+৫ass-7 e? Vrgingll",0.259,*couple zone of restaurant    *class 7 er virgin girl    *fuccboi,0.5179,0.1471,True,False,,Memes/bamboo-vaiya (443).jpg,480,271,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00435.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00435.png,0.5,0,52,train,MUTE_00435.png,english,f7f580accf4c7410,/kaggle/temp/HAMLET/images/MUTE/MUTE_00435.png,offensive,offensive
+MUTE_03484.png,PNG,,MUTE,hate,,1.0,hate,,"0 0১20 MEMঞ
+হ্যাঁ আমার কোন ভাই নেই মধুর ভাই নেই তাই ভাইফোঁটা দেয়নি
+তারপরও হেটার্সরা বলবে দেবের মধু বেত্যা",0.5115,"হ্যাঁ, আমার কোন ভাই নেই    মধুর ভাই নেই তাই ভাইফোটা দেয়নি   তারপরও হেটার্সরা বলবে দেবের মধু বেত্যা",0.8774,0.7736,False,False,,Memes/ovodro_img (264).jpg,1506,2015,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_03484.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_03484.png,0.119107,30,0,train,MUTE_03484.png,bengali,f4a4e4491bb3bb60,/kaggle/temp/HAMLET/images/MUTE/MUTE_03484.png,not offensive,not offensive
+MUTE_00041.png,PNG,,MUTE,hate,,1.0,hate,,"441 44' 041
+আমি ১ দিনে ৬ মিলিয়ন মানুষ হত্যা করছিকি হইছে হিটলার আমি বোমা মাইবা একটা দেশের অর্ধেক জনসংখ্যা খতম করছিকি হইতে সি ওয়াঙ্ক
+আমি জনসম্মৃখে লাখ লাখ মানুষ হত্যা করছি. কি হইছে জজ বুশ আমি ১ দিনে ১ লক্ষ রোহিস্া মারছি ২লক্ষ বাহিব ববছি. কিহইছে আঁং সাং সুচি
+২০ বছর আগে আমি $ টা হরিন মারছিলাম ৫ বছরের জেল হইছে",0.5215,হিটলার   আমি ১ দিনে ৬ মিলিয়ন মানুষ হত্যা করছি... কি হইছে     সি ওয়াঙ্ক   আমি বোমা মাইরা একটা দেশের অর্ধেক জনসংখ্যা খতম করছি ... কি হইছে    জর্জ বুশ  আমি জনসম্মুখে লাখ লাখ মানুষ হত্যা করছি... কি হইছে      আং সাং সুচি    আমি ১ দিনে ১ লক্ষ রোহিঙ্গা মারছি ২ লক্ষ বাহির করছি... কি হইছে      ২০ বছর আগে আমি ১ টা হরিন মারছিলাম... ৫ বছরের জেল হইছে,0.7888,0.4917,True,False,,Memes/bamboo-vaiya (41).jpg,480,720,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00041.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00041.png,0.333333,40,0,train,MUTE_00041.png,bengali,af9a22259ee11ace,/kaggle/temp/HAMLET/images/MUTE/MUTE_00041.png,offensive,offensive
+MUTE_00764.png,PNG,,MUTE,hate,,1.0,hate,,"ব্রেকআপৈর থেকে কষ্টের কিছু নেই
+কৈখনো প্যান্টের চেনে নুনু আটকেছে?
+হ্যাঁ. একবান!ৎ",0.58,ব্রেকআপের থেকে কষ্টের কিছু নেই    কখনো প্যান্টের চেনে নুনু আটকেছে ?  হ্যাঁ... একবার !!,0.9351,0.0,True,False,,Memes/Bangla Thug Life (226).jpg,981,1869,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00764.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00764.png,0.128411,57,0,train,MUTE_00764.png,bengali,b53cd223e1db0cd1,/kaggle/temp/HAMLET/images/MUTE/MUTE_00764.png,not offensive,not offensive
+MUTE_03138.png,PNG,,MUTE,hate,,1.0,hate,,"When someone asks where Is উন্নয়ন ?
+IIJPZIT
+গয3",0.3517,When someone asks where is উন্নয়ন ?,0.7391,0.6522,False,False,,Memes/nurani-memes (142).jpg,839,918,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_03138.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_03138.png,0.261438,10,0,train,MUTE_03138.png,mixed,a799f0da49399561,/kaggle/temp/HAMLET/images/MUTE/MUTE_03138.png,not offensive,not offensive
+MUTE_00569.png,PNG,,MUTE,hate,,1.0,hate,,"ক্যামেরা র্ড তো?
+উফ কাকা কতো হট!
+খেলা কি শুরু করবো?
+আমিতো @ শিহরিত! '67
+fLuuCsuilneunes
+EIRAZZEIRS]",0.6451,ক্যামেরা রেডি তো?  !!! উফ কাকা কতো হট  খেলা কি শুরু করবো ? আমিতো শিহরিত    BRAZZERS,0.7363,0.2418,True,False,,Memes/Bangla Thug Life (30).jpg,1208,720,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00569.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00569.png,0.198675,0,48,train,MUTE_00569.png,bengali,fa9ec1819a4de49a,/kaggle/temp/HAMLET/images/MUTE/MUTE_00569.png,offensive,offensive
+MUTE_00909.png,PNG,,MUTE,hate,,1.0,hate,,"@Bengali_thug_life
+বাবু তোমার পিরিয়ড কয় তারিখে হয়?
+ক্যান মাদারচোদ তুই খাবি নাকি?",0.7212,বাবু তোমার পিরিয়ড কয় তারিখে হয়?  ক্যান মাদারচোদ তুই খাবি নাকি ?,0.775,0.45,True,False,,Memes/Bangla Thug Life (382).jpg,1920,1284,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00909.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00909.png,0.125,0,40,valid,MUTE_00909.png,bengali,cdc51ee468f1c383,/kaggle/temp/HAMLET/images/MUTE/MUTE_00909.png,not offensive,offensive
+MUTE_01258.png,PNG,,MUTE,hate,,1.0,hate,,"থলী মেেয়ে ত্ুঁল্লিকবি রেরকরোঃ
+Wগ] নl;; কেন?
+কারন তুমি একটী বলদ Bঞ.",0.4783,"-এই মেয়ে, তুমি কি হাল টেনে তেল বের করো ?  Wtf না, কেন ?   - কারন তুমি একটা বলদ",0.5224,0.3548,True,False,,Memes/bangla-memes (155).jpg,1440,772,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_01258.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_01258.png,0.166667,0,55,test,MUTE_01258.png,bengali,e9cd271b0af47982,/kaggle/temp/HAMLET/images/MUTE/MUTE_01258.png,not offensive,offensive
+MUTE_01480.png,PNG,,MUTE,hate,,1.0,hate,,"মোো চোষা চোষচচাোমচোষা চোষা চোষচোচোহা চোষা চোষা চো
+আমাকে মনে পরলে তুমি এখন কি করো?
+হাত মারি, মাল বের করি তারপর ঘুমাই",0.515,"আমাকে মনে পরলে তুমি কি করো ?     হাত মারি , মাল বের করি তারপর ঘুমাই",0.5221,0.3982,True,False,,Memes/chosha (96).jpg,534,356,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_01480.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_01480.png,0.449438,0,40,train,MUTE_01480.png,bengali,c63673416a3cc17e,/kaggle/temp/HAMLET/images/MUTE/MUTE_01480.png,not offensive,not offensive
+MUTE_01246.png,PNG,,MUTE,hate,,1.0,hate,,"*A student of BRAC University gets kidnapped*
+His Parents :
+সরাংলা !লয়) ৫৮৬ ৮l৮
+একটীচোরে আমাগো} মুরগি' লইয়া গেসে'",0.4365,*A student of BRAC University gets kidnapped*   His Parents: একটা চোরে আমাগো মুরগি লইয়া গেসে,0.8019,0.7642,False,False,,Memes/bangla-memes (143).jpg,1080,1158,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_01246.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_01246.png,0.207254,8,0,valid,MUTE_01246.png,mixed,86dcf9a2469db1a4,/kaggle/temp/HAMLET/images/MUTE/MUTE_01246.png,not offensive,offensive
+MUTE_00477.png,PNG,,MUTE,hate,,1.0,hate,,"Girls: না) আঙুল দিতে পারবো না Also them:
+@fb com memeholics
+LASER VISION",0.6684,"Girls: না, আঙুল দিতে পারবো না     Also them:",0.5441,0.5441,True,False,,Memes/bamboo-vaiya (485).jpg,1080,944,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00477.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00477.png,0.222222,0,15,valid,MUTE_00477.png,mixed,d8cea193c962796c,/kaggle/temp/HAMLET/images/MUTE/MUTE_00477.png,not offensive,not offensive
+MUTE_03362.png,PNG,,MUTE,hate,,1.0,hate,,"Donltcompare thislegend OM0 MEMEs
+9muns withthisultra legend",0.3602,Don't compare these legend    with these ultra legend,0.6,0.6885,False,False,,Memes/ovodro_img (140).jpg,1690,2015,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_03362.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_03362.png,0.119107,19,0,train,MUTE_03362.png,english,e7f60ce96c0c91e1,/kaggle/temp/HAMLET/images/MUTE/MUTE_03362.png,not offensive,not offensive
+MUTE_03971.png,PNG,,MUTE,hate,,1.0,hate,,,0.0,No Caption,0.0,,False,False,,Memes/ovodro_img (753).jpg,1072,1072,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_03971.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_03971.png,0.223881,0,0,train,MUTE_03971.png,english,b6041f7b6891527b,/kaggle/temp/HAMLET/images/MUTE/MUTE_03971.png,not offensive,not offensive
+MUTE_00875.png,PNG,,MUTE,hate,,1.0,hate,,"বল্তো পখপাীঁকা পেঁপেখায়
+শুধ্রুপাকা পেঁপে কেন কলও খ্খjয় জাস্ট বলে দেখ",0.4385,"বলতো পাখি পাকা পেঁপে খায়     শুধু পাকা পেঁপে কেন, কলাও খায়, জাস্ট বলে দেখ",0.8,0.3286,True,False,,Memes/Bangla Thug Life (348).jpg,1039,782,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/blob/main/images/MUTE/MUTE_00875.png,https://huggingface.co/datasets/NirvanaPrimarch/HAMLET/resolve/main/images/MUTE/MUTE_00875.png,0.230991,0,29,train,MUTE_00875.png,bengali,b8ab90eb33939893,/kaggle/temp/HAMLET/images/MUTE/MUTE_00875.png,not offensive,not offensive
